@@ -1,0 +1,1252 @@
+﻿id_devolucao,id_item_venda,data_devolucao,quantidade_devolvida,valor_reembolsado,quantidade_reintegrada_estoque,motivo_devolucao
+1,111,2024-01-25,1,52.99,0,Produto com defeito
+2,134,2025-08-31,1,83.85,1,Produto diferente do esperado
+3,203,2024-11-26,1,12.78,0,Erro na compra
+4,268,2023-07-13,2,20.52,1,Produto diferente do esperado
+5,370,2025-12-27,1,3.9,1,Arrependimento
+6,495,2024-07-16,1,66.41,1,Produto com defeito
+7,549,2025-11-24,1,3.35,0,Produto danificado
+8,623,2025-08-08,1,129.2,1,Produto diferente do esperado
+9,674,2025-06-12,1,12.47,1,Produto danificado
+10,681,2025-06-04,2,39.0,1,Produto diferente do esperado
+11,688,2024-11-16,1,26.73,1,Erro na compra
+12,706,2024-09-10,1,365.12,0,Arrependimento
+13,714,2023-01-28,1,998.94,0,Erro na compra
+14,726,2025-11-13,1,6.71,0,Produto danificado
+15,798,2023-01-11,1,10.31,0,Arrependimento
+16,799,2024-01-09,1,27.71,1,Arrependimento
+17,877,2025-12-05,1,23.78,1,Produto com defeito
+18,891,2024-02-20,2,20.77,1,Erro na compra
+19,944,2025-05-04,1,28.55,0,Arrependimento
+20,1017,2023-04-27,1,221.8,0,Produto danificado
+21,1050,2024-06-01,1,3926.36,1,Arrependimento
+22,1053,2023-04-24,1,36.45,1,Produto diferente do esperado
+23,1060,2024-02-23,1,21.94,1,Produto danificado
+24,1138,2024-07-19,1,126.57,0,Produto danificado
+25,1200,2023-01-18,1,24.15,0,Produto diferente do esperado
+26,1268,2025-06-03,1,11.93,0,Produto com defeito
+27,1362,2025-05-29,1,23.62,1,Arrependimento
+28,1365,2023-12-31,1,527.69,1,Produto com defeito
+29,1371,2025-12-07,1,31.5,0,Produto diferente do esperado
+30,1420,2023-10-04,2,39.54,2,Produto danificado
+31,1521,2024-03-11,1,12.07,0,Produto diferente do esperado
+32,1535,2024-12-30,2,20.57,0,Validade/qualidade
+33,1546,2024-09-17,1,6.09,0,Erro na compra
+34,1549,2025-12-31,1,259.21,0,Produto diferente do esperado
+35,1672,2023-05-08,3,39.44,2,Produto diferente do esperado
+36,1728,2024-08-08,1,484.31,0,Produto com defeito
+37,1751,2024-01-20,1,13.69,0,Erro na compra
+38,1764,2024-03-20,1,11.0,0,Produto diferente do esperado
+39,1835,2025-04-22,2,12.63,2,Validade/qualidade
+40,1853,2025-03-04,2,31.6,1,Produto com defeito
+41,1869,2025-02-09,1,60.27,1,Validade/qualidade
+42,1892,2024-05-06,1,16.58,0,Produto com defeito
+43,1895,2024-05-03,1,2721.59,1,Produto danificado
+44,2006,2025-02-27,1,275.74,0,Validade/qualidade
+45,2065,2025-06-26,2,116.41,0,Produto danificado
+46,2066,2023-12-19,1,90.44,0,Erro na compra
+47,2067,2025-11-22,1,13.97,1,Produto danificado
+48,2078,2023-07-20,1,368.35,0,Produto com defeito
+49,2099,2023-07-07,1,9.07,0,Produto com defeito
+50,2130,2026-01-04,1,973.42,0,Erro na compra
+51,2134,2024-12-15,1,16.91,0,Produto com defeito
+52,2150,2025-07-20,1,11.75,0,Produto com defeito
+53,2157,2025-05-17,2,10.31,0,Produto danificado
+54,2312,2023-11-22,2,250.48,2,Produto com defeito
+55,2341,2025-05-11,1,16.58,1,Produto com defeito
+56,2347,2025-02-01,1,3.81,1,Produto danificado
+57,2461,2025-03-07,1,9.32,0,Erro na compra
+58,2478,2023-09-26,1,40.21,1,Produto danificado
+59,2498,2023-11-30,1,55.97,1,Validade/qualidade
+60,2514,2024-10-10,1,5.86,0,Produto diferente do esperado
+61,2544,2025-04-04,1,895.49,1,Produto danificado
+62,2561,2026-01-17,1,27.42,1,Erro na compra
+63,2637,2023-08-25,1,9.42,1,Produto danificado
+64,2640,2025-03-28,1,73.27,0,Erro na compra
+65,2677,2025-11-17,1,34.9,0,Produto danificado
+66,2688,2024-07-04,2,1122.86,2,Produto diferente do esperado
+67,2744,2023-12-30,1,8.07,0,Produto com defeito
+68,2758,2023-12-13,1,8.56,1,Validade/qualidade
+69,2791,2025-12-01,1,3.94,0,Erro na compra
+70,2841,2024-09-21,1,1454.28,1,Arrependimento
+71,2849,2024-07-16,1,9.76,0,Validade/qualidade
+72,2857,2023-06-07,1,7.58,1,Produto com defeito
+73,2860,2024-06-15,1,19.78,1,Erro na compra
+74,2873,2023-12-09,1,106.37,1,Arrependimento
+75,2877,2025-02-07,1,18.63,0,Arrependimento
+76,2911,2025-11-28,1,312.21,1,Produto danificado
+77,2952,2024-04-13,2,16.22,2,Produto diferente do esperado
+78,2995,2024-11-13,2,8.26,1,Produto diferente do esperado
+79,3006,2023-09-25,1,1322.9,0,Produto com defeito
+80,3040,2024-05-21,2,21.79,1,Produto danificado
+81,3103,2023-04-28,2,6.94,1,Arrependimento
+82,3104,2024-09-01,1,3.81,0,Produto com defeito
+83,3163,2025-02-07,1,438.89,1,Produto diferente do esperado
+84,3243,2025-05-18,1,96.58,1,Arrependimento
+85,3361,2024-09-16,1,42.22,0,Produto diferente do esperado
+86,3398,2025-10-20,1,12.12,1,Arrependimento
+87,3404,2023-07-29,1,4123.34,0,Produto danificado
+88,3409,2025-12-02,1,11.26,0,Arrependimento
+89,3439,2025-10-08,1,31.11,0,Produto diferente do esperado
+90,3450,2023-10-31,1,8.48,1,Produto com defeito
+91,3485,2023-07-02,1,22.14,0,Validade/qualidade
+92,3497,2024-12-17,1,35.14,1,Erro na compra
+93,3648,2024-10-11,1,7.99,0,Erro na compra
+94,3672,2024-12-10,1,7.72,1,Produto com defeito
+95,3702,2023-06-18,1,1009.74,1,Produto danificado
+96,3788,2024-12-02,1,13.14,0,Produto danificado
+97,3823,2024-01-05,1,227.97,0,Produto diferente do esperado
+98,3849,2024-04-27,2,71.72,2,Produto diferente do esperado
+99,3867,2025-06-19,2,7.96,0,Erro na compra
+100,3927,2024-03-18,2,10.3,2,Arrependimento
+101,3937,2025-01-31,1,9.77,1,Validade/qualidade
+102,3959,2024-05-14,1,3925.4,0,Arrependimento
+103,4095,2023-11-13,1,10.13,1,Validade/qualidade
+104,4104,2023-07-10,1,3.56,1,Produto diferente do esperado
+105,4193,2023-05-27,1,17.95,1,Produto com defeito
+106,4233,2023-03-16,1,35.53,1,Produto com defeito
+107,4256,2023-06-29,2,16.48,2,Erro na compra
+108,4288,2023-03-28,1,5.63,0,Produto com defeito
+109,4297,2025-11-20,1,6.87,0,Produto diferente do esperado
+110,4313,2025-09-18,1,10.12,1,Arrependimento
+111,4317,2024-01-05,1,749.99,1,Erro na compra
+112,4335,2025-10-07,1,14.32,0,Produto danificado
+113,4361,2023-12-24,1,5.59,1,Produto com defeito
+114,4373,2023-09-27,1,20.82,1,Arrependimento
+115,4555,2024-05-25,1,16.83,1,Erro na compra
+116,4594,2023-04-30,1,4.89,0,Arrependimento
+117,4646,2024-02-23,1,25.65,0,Erro na compra
+118,4670,2024-02-11,1,178.7,1,Erro na compra
+119,4700,2024-12-11,1,4.99,0,Produto danificado
+120,4781,2025-01-24,1,11.34,1,Erro na compra
+121,4789,2024-10-16,1,124.77,1,Produto com defeito
+122,4877,2025-09-04,1,16.82,0,Arrependimento
+123,4911,2024-05-18,1,28.51,0,Arrependimento
+124,4991,2023-04-24,1,11.6,1,Validade/qualidade
+125,5046,2023-02-18,3,23.04,3,Erro na compra
+126,5081,2025-11-20,1,298.29,1,Produto com defeito
+127,5196,2023-10-26,2,5.62,2,Produto com defeito
+128,5200,2025-02-01,1,4.92,1,Produto diferente do esperado
+129,5211,2025-10-02,1,179.99,1,Validade/qualidade
+130,5238,2023-07-19,1,9.9,1,Produto com defeito
+131,5249,2023-11-03,3,99.81,0,Erro na compra
+132,5290,2024-01-03,1,21.73,0,Produto com defeito
+133,5338,2025-07-04,1,31.41,0,Produto com defeito
+134,5381,2025-01-07,1,49.75,0,Validade/qualidade
+135,5477,2023-06-29,1,596.78,1,Produto danificado
+136,5533,2024-10-07,1,4062.43,0,Arrependimento
+137,5601,2024-07-15,2,29.62,1,Validade/qualidade
+138,5665,2024-06-21,1,9.88,0,Erro na compra
+139,5714,2024-09-18,1,14.57,1,Erro na compra
+140,5850,2024-04-09,1,232.8,0,Erro na compra
+141,5944,2026-01-13,1,5.3,0,Erro na compra
+142,5945,2025-09-30,1,45.03,0,Produto com defeito
+143,5993,2024-10-03,2,177.38,2,Produto danificado
+144,6066,2024-12-06,1,10.48,1,Produto com defeito
+145,6216,2025-04-04,1,13.78,0,Produto danificado
+146,6267,2025-01-29,1,28.89,0,Produto com defeito
+147,6279,2024-05-05,1,7.76,0,Produto danificado
+148,6343,2024-04-05,1,635.4,0,Produto com defeito
+149,6421,2023-07-06,1,28.47,0,Arrependimento
+150,6433,2025-06-12,1,41.87,0,Arrependimento
+151,6516,2024-07-25,1,8.63,1,Produto danificado
+152,6654,2023-04-06,1,5.24,1,Produto com defeito
+153,6681,2024-12-30,1,8.98,0,Erro na compra
+154,6816,2023-08-04,1,170.26,1,Produto com defeito
+155,6846,2024-12-20,2,461.1,1,Produto com defeito
+156,6881,2025-02-18,1,9.58,1,Produto com defeito
+157,6907,2025-09-18,1,3775.53,1,Produto com defeito
+158,6916,2025-04-29,1,44.96,1,Produto com defeito
+159,6961,2024-02-08,1,9.82,1,Produto com defeito
+160,7130,2025-08-22,1,1407.76,0,Produto danificado
+161,7165,2025-01-23,1,7.34,1,Erro na compra
+162,7185,2025-09-03,1,12.11,0,Produto com defeito
+163,7237,2023-03-31,1,218.81,1,Arrependimento
+164,7283,2023-09-15,1,31.54,0,Produto com defeito
+165,7294,2025-04-12,1,122.65,0,Produto diferente do esperado
+166,7309,2025-05-22,2,86.16,0,Produto com defeito
+167,7396,2025-07-29,1,126.48,0,Produto diferente do esperado
+168,7407,2023-08-24,1,30.14,0,Erro na compra
+169,7509,2024-08-15,1,10.18,0,Erro na compra
+170,7510,2024-04-21,1,19.48,1,Produto com defeito
+171,7536,2024-12-15,1,1336.03,1,Produto danificado
+172,7544,2024-07-19,1,4.98,0,Erro na compra
+173,7571,2024-10-27,2,85.76,2,Validade/qualidade
+174,7613,2025-01-26,1,382.43,1,Produto diferente do esperado
+175,7633,2023-12-11,1,883.73,1,Validade/qualidade
+176,7680,2023-10-14,1,505.07,1,Produto danificado
+177,7700,2025-09-26,1,13.99,1,Arrependimento
+178,7796,2024-01-20,1,187.41,1,Produto danificado
+179,7873,2025-07-25,1,8.41,0,Produto diferente do esperado
+180,7937,2023-11-25,2,49.21,1,Erro na compra
+181,7966,2024-05-08,3,553.47,2,Arrependimento
+182,8043,2025-10-02,2,512.91,2,Arrependimento
+183,8182,2024-10-06,1,298.54,0,Produto diferente do esperado
+184,8231,2025-06-11,1,1171.91,1,Produto danificado
+185,8270,2024-04-29,2,101.36,1,Arrependimento
+186,8291,2023-09-25,1,7.35,1,Produto diferente do esperado
+187,8332,2025-12-07,1,6.0,1,Produto com defeito
+188,8474,2023-03-01,2,24.98,1,Arrependimento
+189,8541,2023-12-07,1,12.7,1,Arrependimento
+190,8567,2023-06-07,1,1411.62,1,Produto com defeito
+191,8648,2025-12-02,1,319.08,1,Produto diferente do esperado
+192,8653,2024-05-15,1,12.14,0,Produto danificado
+193,8743,2023-05-28,1,3915.86,1,Produto diferente do esperado
+194,8764,2025-11-02,2,208.38,2,Arrependimento
+195,8780,2025-01-08,1,11.3,0,Produto com defeito
+196,8784,2025-11-07,1,221.23,1,Erro na compra
+197,8818,2023-05-17,1,10.36,1,Erro na compra
+198,8849,2026-01-13,1,23.34,0,Produto com defeito
+199,8871,2024-12-13,1,18.3,1,Produto com defeito
+200,8875,2024-10-11,1,7.06,1,Produto danificado
+201,8905,2025-09-05,2,5231.07,1,Produto com defeito
+202,8951,2025-04-18,1,4.08,1,Erro na compra
+203,8977,2023-09-28,1,1603.53,0,Arrependimento
+204,8978,2023-08-08,1,6.32,0,Produto danificado
+205,9088,2024-11-28,1,517.05,1,Produto diferente do esperado
+206,9121,2024-01-18,2,545.34,0,Produto com defeito
+207,9134,2024-03-03,1,27.87,0,Arrependimento
+208,9219,2025-06-26,1,63.74,0,Erro na compra
+209,9244,2025-01-29,1,27.43,1,Validade/qualidade
+210,9254,2024-10-20,1,5.06,0,Produto com defeito
+211,9271,2023-12-26,1,5.37,0,Erro na compra
+212,9285,2024-05-21,1,14.22,1,Arrependimento
+213,9402,2023-08-21,1,52.64,1,Produto com defeito
+214,9434,2024-12-03,2,251.84,0,Produto com defeito
+215,9463,2023-02-04,2,20.8,0,Arrependimento
+216,9550,2024-07-23,1,7.82,1,Arrependimento
+217,9635,2023-04-03,1,7.72,0,Produto com defeito
+218,9660,2024-10-24,1,3.37,1,Erro na compra
+219,9768,2025-08-26,1,6.27,1,Produto danificado
+220,9791,2025-05-20,2,45.22,1,Produto danificado
+221,9824,2024-04-04,2,15.8,0,Produto danificado
+222,9965,2025-06-19,1,9.53,1,Erro na compra
+223,10011,2023-10-12,1,264.69,1,Produto com defeito
+224,10032,2023-09-22,1,18.32,1,Produto danificado
+225,10110,2023-08-14,1,256.53,0,Produto com defeito
+226,10142,2025-01-05,1,22.25,0,Validade/qualidade
+227,10153,2023-07-28,2,2829.86,1,Produto diferente do esperado
+228,10183,2025-09-01,1,311.24,1,Validade/qualidade
+229,10206,2025-11-16,1,2664.75,0,Validade/qualidade
+230,10234,2023-10-15,1,3.75,1,Produto danificado
+231,10414,2024-07-17,1,10.58,1,Arrependimento
+232,10417,2024-03-03,2,11.51,1,Produto com defeito
+233,10425,2025-12-04,1,41.59,0,Produto danificado
+234,10582,2025-05-30,1,641.92,0,Produto com defeito
+235,10588,2025-12-05,1,15.6,1,Arrependimento
+236,10593,2025-12-26,1,45.09,1,Produto com defeito
+237,10678,2023-07-16,2,44.42,1,Produto com defeito
+238,10688,2026-01-03,1,89.78,1,Produto com defeito
+239,10707,2023-10-06,1,1422.91,0,Produto danificado
+240,10816,2025-09-10,1,11.57,1,Produto diferente do esperado
+241,10827,2025-06-05,1,8.0,1,Arrependimento
+242,10838,2025-02-16,1,12.35,1,Arrependimento
+243,10845,2023-06-13,1,208.42,0,Produto danificado
+244,10849,2025-01-19,1,347.18,1,Produto danificado
+245,10851,2023-05-28,1,79.22,0,Erro na compra
+246,10858,2026-01-11,2,582.37,2,Produto com defeito
+247,10883,2025-10-12,1,637.3,0,Produto com defeito
+248,10903,2023-07-29,1,258.4,1,Produto com defeito
+249,10924,2024-07-29,2,19.26,2,Validade/qualidade
+250,10940,2024-09-05,1,14.0,0,Produto danificado
+251,10993,2024-06-27,1,46.05,0,Produto com defeito
+252,11018,2024-12-17,1,11.97,1,Erro na compra
+253,11028,2023-12-20,1,239.43,0,Produto danificado
+254,11129,2024-04-14,1,101.03,0,Produto com defeito
+255,11153,2025-09-19,1,22.88,0,Arrependimento
+256,11256,2023-05-16,1,107.6,1,Produto danificado
+257,11266,2023-04-12,1,43.15,0,Erro na compra
+258,11274,2024-02-20,2,1131.53,0,Produto diferente do esperado
+259,11283,2025-11-09,1,2.98,1,Produto com defeito
+260,11439,2023-09-02,1,3980.51,1,Validade/qualidade
+261,11450,2025-12-18,2,20.8,1,Produto diferente do esperado
+262,11506,2023-12-07,1,128.31,0,Erro na compra
+263,11654,2024-11-10,1,7.71,0,Erro na compra
+264,11663,2023-05-13,1,88.55,0,Produto danificado
+265,11733,2025-12-07,1,508.13,0,Produto danificado
+266,11739,2023-11-10,1,3.79,1,Erro na compra
+267,11812,2023-12-20,2,17.7,1,Produto com defeito
+268,11855,2024-07-10,2,3288.57,2,Erro na compra
+269,11874,2024-08-09,1,7.25,1,Validade/qualidade
+270,11913,2024-10-16,1,37.79,1,Arrependimento
+271,11936,2025-02-16,1,5.14,1,Erro na compra
+272,11938,2024-01-23,1,9.16,1,Produto danificado
+273,12006,2024-05-05,2,43.62,0,Produto com defeito
+274,12132,2025-04-02,1,17.47,1,Produto com defeito
+275,12197,2025-12-14,1,137.05,0,Produto diferente do esperado
+276,12682,2023-05-09,2,527.91,2,Produto com defeito
+277,12706,2023-05-27,1,9.93,0,Arrependimento
+278,12730,2024-09-04,1,9.73,0,Erro na compra
+279,12735,2024-06-04,1,20.94,0,Produto diferente do esperado
+280,12758,2025-09-11,1,21.61,0,Arrependimento
+281,12811,2025-06-03,1,27.92,1,Produto com defeito
+282,12845,2024-07-18,1,349.47,1,Produto com defeito
+283,12993,2024-10-25,1,9.45,0,Erro na compra
+284,13057,2025-04-05,3,25.63,3,Arrependimento
+285,13131,2023-11-12,1,5.6,1,Produto diferente do esperado
+286,13142,2026-01-07,1,6.16,1,Produto danificado
+287,13410,2023-10-13,1,56.26,1,Produto diferente do esperado
+288,13427,2023-02-16,2,49.84,0,Arrependimento
+289,13463,2023-08-20,1,5.78,1,Produto com defeito
+290,13671,2024-11-04,1,20.43,1,Erro na compra
+291,13720,2024-09-01,1,6.88,0,Arrependimento
+292,13799,2024-04-18,1,43.69,1,Produto com defeito
+293,13800,2025-10-25,1,3.5,1,Produto com defeito
+294,13882,2023-02-08,1,28.44,1,Produto com defeito
+295,13886,2024-03-30,1,1491.18,0,Arrependimento
+296,13970,2024-07-04,1,267.93,0,Produto com defeito
+297,14022,2023-08-09,2,12.24,1,Produto diferente do esperado
+298,14024,2024-07-05,1,180.7,0,Produto com defeito
+299,14048,2025-01-29,1,219.41,0,Arrependimento
+300,14057,2024-04-18,1,11.3,1,Arrependimento
+301,14131,2023-08-02,1,19.93,0,Validade/qualidade
+302,14173,2023-09-17,2,43.28,1,Produto diferente do esperado
+303,14237,2025-02-23,1,10.21,0,Produto com defeito
+304,14292,2024-05-29,1,24.84,1,Arrependimento
+305,14361,2025-11-06,3,26.64,0,Arrependimento
+306,14370,2024-04-13,1,86.26,0,Produto danificado
+307,14375,2025-09-17,1,24.0,1,Arrependimento
+308,14376,2024-03-09,1,19.84,1,Produto diferente do esperado
+309,14420,2024-11-28,1,21.64,1,Produto diferente do esperado
+310,14495,2024-06-23,1,7.06,0,Validade/qualidade
+311,14539,2025-04-26,3,11.13,2,Erro na compra
+312,14601,2023-09-27,1,10.97,1,Produto danificado
+313,14614,2024-04-21,1,835.21,0,Produto com defeito
+314,14643,2024-12-14,1,24.69,0,Produto diferente do esperado
+315,14645,2023-03-27,1,12.02,0,Produto danificado
+316,14670,2023-04-20,2,16.25,1,Produto com defeito
+317,14804,2023-07-21,1,11.65,0,Validade/qualidade
+318,14855,2025-02-10,1,3.23,0,Produto danificado
+319,14860,2024-09-03,1,5.41,1,Produto diferente do esperado
+320,14907,2024-02-05,1,3.87,0,Produto diferente do esperado
+321,15010,2025-09-26,1,36.79,0,Produto com defeito
+322,15031,2023-08-17,1,11.1,0,Produto com defeito
+323,15093,2023-03-22,1,3.85,1,Produto diferente do esperado
+324,15111,2023-05-29,1,21.21,1,Erro na compra
+325,15166,2025-02-15,4,44.08,3,Arrependimento
+326,15174,2024-09-08,1,5.7,0,Validade/qualidade
+327,15184,2025-07-10,1,16.04,0,Produto com defeito
+328,15221,2023-09-19,1,29.98,0,Arrependimento
+329,15239,2023-11-02,1,29.04,1,Produto danificado
+330,15274,2024-01-06,1,3.54,1,Arrependimento
+331,15302,2024-10-08,1,17.42,0,Produto com defeito
+332,15419,2025-02-27,1,24.47,0,Produto diferente do esperado
+333,15420,2025-07-04,1,268.34,0,Erro na compra
+334,15444,2024-10-16,2,20.16,0,Arrependimento
+335,15475,2025-04-12,1,648.48,1,Produto danificado
+336,15495,2025-12-27,1,282.24,1,Arrependimento
+337,15541,2024-02-09,1,12.3,0,Validade/qualidade
+338,15596,2023-07-14,2,239.31,2,Produto com defeito
+339,15745,2025-07-05,1,28.38,0,Produto com defeito
+340,15773,2024-04-04,1,17.04,0,Erro na compra
+341,15856,2023-07-15,1,263.9,0,Arrependimento
+342,15876,2023-07-27,1,12.28,1,Produto diferente do esperado
+343,15887,2023-08-18,1,46.67,0,Produto diferente do esperado
+344,15894,2023-02-18,1,21.41,0,Produto danificado
+345,16020,2025-10-10,1,5.32,1,Validade/qualidade
+346,16075,2024-12-28,1,121.72,1,Arrependimento
+347,16092,2023-12-23,1,6.83,1,Produto diferente do esperado
+348,16178,2023-10-13,1,14.83,0,Produto com defeito
+349,16221,2023-08-02,1,8.31,1,Produto diferente do esperado
+350,16245,2024-05-26,1,80.49,0,Produto com defeito
+351,16269,2023-12-31,1,9.8,0,Erro na compra
+352,16285,2025-02-16,1,15.96,0,Arrependimento
+353,16333,2023-05-19,1,10.86,0,Produto diferente do esperado
+354,16343,2023-11-19,1,16.95,1,Produto com defeito
+355,16469,2025-02-15,1,27.37,1,Produto com defeito
+356,16548,2023-06-07,1,22.56,0,Validade/qualidade
+357,16575,2023-11-22,1,28.92,1,Produto danificado
+358,16653,2023-06-03,2,18.04,0,Produto danificado
+359,16666,2024-03-12,1,104.32,1,Produto com defeito
+360,16703,2023-08-28,1,470.63,0,Produto danificado
+361,16710,2023-01-30,2,36.45,1,Produto com defeito
+362,16753,2024-02-03,1,131.76,1,Arrependimento
+363,16841,2024-06-10,1,10.06,0,Produto diferente do esperado
+364,16846,2025-05-26,1,17.26,0,Produto danificado
+365,16883,2026-01-13,1,15.22,1,Produto com defeito
+366,16930,2023-06-28,1,8.78,0,Arrependimento
+367,16959,2023-11-23,1,10.98,0,Validade/qualidade
+368,17003,2026-01-15,1,63.95,1,Arrependimento
+369,17005,2025-04-25,2,19.02,2,Produto danificado
+370,17008,2025-09-28,1,8.48,1,Produto danificado
+371,17022,2024-11-03,1,205.07,0,Produto danificado
+372,17029,2024-12-22,1,15.24,1,Produto com defeito
+373,17059,2024-02-02,1,27.39,1,Produto danificado
+374,17084,2023-12-18,2,970.69,1,Produto com defeito
+375,17113,2024-03-02,1,894.94,1,Arrependimento
+376,17201,2024-01-05,1,24.9,1,Produto diferente do esperado
+377,17231,2026-01-19,1,5.58,1,Arrependimento
+378,17232,2024-02-11,1,11.14,0,Produto danificado
+379,17253,2023-12-12,1,44.5,0,Produto com defeito
+380,17317,2023-09-05,1,6.31,0,Produto com defeito
+381,17318,2024-09-28,2,32.41,1,Validade/qualidade
+382,17335,2024-02-24,1,13.45,0,Erro na compra
+383,17393,2025-04-01,1,78.78,1,Arrependimento
+384,17413,2024-08-13,1,148.04,0,Produto com defeito
+385,17429,2023-06-19,3,70.48,3,Produto com defeito
+386,17436,2024-02-09,2,71.64,1,Produto danificado
+387,17514,2024-04-10,1,11.33,1,Arrependimento
+388,17521,2023-11-19,1,26.5,0,Produto com defeito
+389,17532,2023-08-05,1,242.37,0,Arrependimento
+390,17553,2025-05-22,1,53.5,1,Produto diferente do esperado
+391,17580,2023-05-27,1,3588.11,0,Erro na compra
+392,17591,2024-05-17,1,20.48,0,Produto com defeito
+393,17629,2024-05-02,1,323.53,0,Produto com defeito
+394,17635,2023-05-21,1,104.56,1,Produto com defeito
+395,17681,2023-03-30,1,150.06,1,Erro na compra
+396,17778,2024-11-15,1,223.39,0,Arrependimento
+397,17839,2024-02-21,1,19.17,1,Erro na compra
+398,17862,2023-06-03,1,35.66,1,Produto diferente do esperado
+399,17884,2024-12-08,1,4.01,0,Produto danificado
+400,17935,2023-08-23,1,32.09,1,Produto com defeito
+401,18012,2023-12-24,1,124.03,0,Produto danificado
+402,18027,2024-06-02,1,2.3,1,Validade/qualidade
+403,18041,2023-08-07,1,25.77,1,Produto diferente do esperado
+404,18125,2025-04-05,1,23.32,0,Produto com defeito
+405,18289,2025-08-04,1,9.84,1,Produto danificado
+406,18293,2023-05-08,1,158.76,0,Erro na compra
+407,18299,2024-09-07,2,797.91,0,Produto diferente do esperado
+408,18318,2023-03-14,1,2730.3,0,Erro na compra
+409,18425,2024-04-30,1,9.79,1,Produto com defeito
+410,18457,2023-12-25,1,144.3,0,Produto com defeito
+411,18493,2023-12-04,1,493.68,0,Produto com defeito
+412,18575,2024-06-24,1,28.47,1,Arrependimento
+413,18576,2024-11-13,1,5.68,0,Arrependimento
+414,18629,2024-01-14,1,301.75,1,Erro na compra
+415,18662,2024-07-18,1,16.34,0,Erro na compra
+416,18691,2025-03-05,1,17.78,1,Arrependimento
+417,18746,2023-11-11,1,6.11,0,Arrependimento
+418,18758,2023-06-13,1,25.82,0,Produto diferente do esperado
+419,18960,2023-02-17,2,310.56,1,Arrependimento
+420,19021,2024-10-08,1,9.87,0,Produto danificado
+421,19121,2023-05-16,1,84.81,0,Produto com defeito
+422,19166,2024-05-16,1,5.94,1,Erro na compra
+423,19202,2023-01-16,1,5.42,0,Produto com defeito
+424,19228,2023-05-08,1,117.5,0,Erro na compra
+425,19232,2023-12-12,1,845.22,0,Validade/qualidade
+426,19312,2025-12-28,1,20.06,1,Produto diferente do esperado
+427,19365,2024-12-24,1,31.39,0,Produto danificado
+428,19385,2024-12-19,2,92.26,2,Validade/qualidade
+429,19393,2026-01-15,1,3187.99,0,Arrependimento
+430,19419,2025-01-04,1,22.15,1,Produto danificado
+431,19473,2025-06-18,1,1313.56,0,Erro na compra
+432,19481,2025-11-13,1,13.97,0,Produto com defeito
+433,19519,2025-02-04,1,111.35,1,Produto com defeito
+434,19637,2023-03-07,1,198.14,0,Produto diferente do esperado
+435,19683,2024-03-13,2,39.8,1,Produto diferente do esperado
+436,19704,2023-06-14,1,82.27,1,Arrependimento
+437,19726,2023-07-03,1,3.6,0,Produto com defeito
+438,19744,2023-07-06,1,174.96,1,Produto com defeito
+439,19749,2024-02-12,2,58.02,2,Produto diferente do esperado
+440,19772,2024-10-04,1,6.4,0,Arrependimento
+441,19821,2023-12-10,1,20.54,0,Produto diferente do esperado
+442,19873,2025-06-18,1,253.72,1,Produto com defeito
+443,19884,2025-10-27,1,4.93,1,Produto danificado
+444,19912,2024-09-21,1,11.78,1,Produto diferente do esperado
+445,20009,2024-08-03,1,24.83,0,Produto com defeito
+446,20044,2025-01-30,1,27.26,1,Produto com defeito
+447,20132,2024-09-16,2,1385.44,2,Produto diferente do esperado
+448,20242,2024-10-12,1,11.7,1,Produto diferente do esperado
+449,20257,2023-10-02,1,3616.06,1,Produto diferente do esperado
+450,20299,2023-05-30,1,12.92,0,Produto com defeito
+451,20334,2025-07-04,1,13.33,0,Validade/qualidade
+452,20423,2024-06-21,1,55.38,0,Produto diferente do esperado
+453,20567,2023-10-07,1,877.55,1,Arrependimento
+454,20604,2023-05-05,1,3.76,0,Produto danificado
+455,20640,2025-03-05,1,27.8,0,Produto diferente do esperado
+456,20644,2024-06-16,1,774.63,0,Produto com defeito
+457,20765,2023-02-06,2,45.56,1,Produto com defeito
+458,20778,2023-03-17,1,3.18,0,Produto com defeito
+459,20831,2024-11-25,1,41.97,0,Produto diferente do esperado
+460,20855,2025-05-15,1,5.96,1,Produto diferente do esperado
+461,20866,2025-03-17,1,23.86,1,Produto com defeito
+462,20887,2023-02-18,1,3393.94,0,Arrependimento
+463,20998,2024-12-06,2,131.58,2,Produto diferente do esperado
+464,21059,2023-04-24,1,8.33,0,Produto diferente do esperado
+465,21124,2025-07-16,1,22.88,0,Validade/qualidade
+466,21154,2025-10-28,1,359.7,0,Erro na compra
+467,21184,2023-06-21,1,39.52,0,Produto com defeito
+468,21214,2025-08-19,1,10.57,1,Produto danificado
+469,21400,2024-03-28,1,15.43,0,Produto danificado
+470,21661,2025-02-18,1,422.49,0,Produto com defeito
+471,21688,2024-05-29,1,4183.69,0,Produto danificado
+472,21689,2025-08-11,1,13.89,0,Erro na compra
+473,21752,2023-12-17,1,8.98,1,Produto diferente do esperado
+474,21815,2024-02-22,1,40.36,1,Produto diferente do esperado
+475,21833,2024-04-10,1,8.63,1,Produto diferente do esperado
+476,21870,2023-08-06,1,5.12,0,Produto diferente do esperado
+477,21947,2025-11-06,1,18.36,1,Produto danificado
+478,21964,2024-10-24,3,12.27,3,Produto diferente do esperado
+479,22060,2024-06-18,1,401.54,0,Erro na compra
+480,22098,2023-12-01,1,11.14,0,Produto com defeito
+481,22123,2025-05-11,1,4499.83,0,Produto com defeito
+482,22183,2025-04-02,1,3.99,1,Produto com defeito
+483,22422,2025-02-21,2,7.28,0,Arrependimento
+484,22511,2024-12-23,1,7.88,1,Produto com defeito
+485,22590,2025-03-09,1,267.15,0,Produto danificado
+486,22735,2023-07-28,2,7767.2,2,Produto diferente do esperado
+487,22752,2025-10-22,1,29.14,1,Produto com defeito
+488,22759,2025-03-18,2,230.12,1,Erro na compra
+489,22776,2024-02-08,3,10950.9,3,Produto com defeito
+490,22896,2024-05-10,3,16.65,3,Produto com defeito
+491,22912,2023-04-04,1,124.4,0,Produto diferente do esperado
+492,22938,2025-09-13,1,67.12,1,Produto com defeito
+493,22951,2025-10-24,1,98.77,1,Produto diferente do esperado
+494,22958,2023-07-09,1,10.73,0,Produto diferente do esperado
+495,23004,2024-11-11,1,20.15,1,Arrependimento
+496,23011,2024-07-16,1,211.97,0,Produto com defeito
+497,23071,2025-11-13,1,82.03,0,Produto com defeito
+498,23086,2023-09-04,1,5.36,1,Produto com defeito
+499,23151,2023-06-23,1,18.2,1,Erro na compra
+500,23248,2024-10-11,1,6.2,1,Produto com defeito
+501,23311,2023-09-25,1,114.67,1,Erro na compra
+502,23329,2023-09-23,1,12.4,1,Validade/qualidade
+503,23354,2025-11-20,2,50.21,2,Arrependimento
+504,23377,2024-12-13,1,5.09,1,Produto danificado
+505,23484,2023-01-26,1,10.35,1,Validade/qualidade
+506,23515,2024-11-12,1,6.02,0,Erro na compra
+507,23575,2024-10-29,1,84.74,0,Produto com defeito
+508,23585,2025-12-18,1,3211.42,0,Produto danificado
+509,23589,2023-01-28,1,10.57,1,Erro na compra
+510,23629,2025-11-28,1,2.76,0,Produto com defeito
+511,23633,2023-08-27,2,10.75,1,Produto diferente do esperado
+512,23634,2025-05-14,1,4.96,1,Produto com defeito
+513,23652,2023-02-24,1,33.97,1,Validade/qualidade
+514,23775,2023-08-24,1,4.81,0,Produto com defeito
+515,23802,2023-11-24,2,39.4,1,Erro na compra
+516,23839,2025-05-13,2,620.49,0,Produto diferente do esperado
+517,23867,2023-10-30,1,7.78,1,Arrependimento
+518,23871,2024-06-01,1,11.98,1,Produto com defeito
+519,23905,2024-10-08,1,22.96,0,Produto diferente do esperado
+520,23927,2024-06-05,2,8.18,2,Produto com defeito
+521,23993,2023-10-22,1,31.58,0,Produto diferente do esperado
+522,24054,2024-09-02,1,6.51,0,Erro na compra
+523,24232,2024-03-30,1,222.65,0,Produto com defeito
+524,24456,2024-01-02,1,277.81,0,Produto danificado
+525,24516,2023-12-23,1,24.53,1,Produto com defeito
+526,24526,2025-11-07,2,9.0,1,Validade/qualidade
+527,24537,2023-10-13,1,11.05,1,Arrependimento
+528,24539,2025-05-22,1,22.15,1,Produto danificado
+529,24557,2025-08-14,2,15.53,1,Produto com defeito
+530,24586,2025-12-13,1,2.57,0,Erro na compra
+531,24612,2024-11-14,1,4.27,0,Arrependimento
+532,24690,2024-10-30,1,24.24,0,Validade/qualidade
+533,24708,2024-01-18,1,28.71,1,Produto danificado
+534,24719,2025-06-19,1,571.24,0,Erro na compra
+535,24724,2025-12-17,1,9.12,0,Produto com defeito
+536,24762,2023-07-20,1,11.64,1,Erro na compra
+537,24788,2024-08-15,1,26.51,1,Produto com defeito
+538,24833,2024-10-10,1,25.13,1,Erro na compra
+539,24876,2024-05-24,1,26.49,1,Validade/qualidade
+540,25036,2024-12-05,1,3.75,1,Produto com defeito
+541,25077,2025-05-22,1,26.97,1,Erro na compra
+542,25080,2024-04-29,1,215.85,0,Produto com defeito
+543,25100,2023-08-22,1,3.72,0,Erro na compra
+544,25126,2024-05-18,1,20.5,1,Produto diferente do esperado
+545,25138,2024-01-03,1,5.38,0,Produto diferente do esperado
+546,25208,2024-08-07,1,14.57,0,Produto diferente do esperado
+547,25253,2024-03-11,2,14.22,2,Validade/qualidade
+548,25267,2024-07-14,1,12.79,1,Produto com defeito
+549,25275,2024-03-13,1,5.99,0,Validade/qualidade
+550,25288,2023-12-03,1,266.71,0,Erro na compra
+551,25360,2023-11-25,1,5.34,0,Produto danificado
+552,25366,2024-12-07,1,11.25,0,Produto diferente do esperado
+553,25397,2024-01-23,1,1141.17,1,Produto danificado
+554,25483,2024-03-27,1,3.42,1,Produto com defeito
+555,25587,2025-10-21,1,225.19,0,Produto diferente do esperado
+556,25593,2023-06-10,1,12.42,0,Arrependimento
+557,25594,2025-03-20,1,206.67,1,Produto danificado
+558,25637,2024-06-23,1,17.38,1,Produto com defeito
+559,25832,2025-04-19,1,3.7,0,Arrependimento
+560,25930,2023-04-29,2,45.12,1,Produto diferente do esperado
+561,25936,2023-10-19,2,23.76,0,Produto com defeito
+562,26115,2024-05-18,2,19.41,1,Arrependimento
+563,26138,2023-09-06,1,3.37,1,Erro na compra
+564,26160,2025-07-29,2,57.4,2,Erro na compra
+565,26181,2024-01-03,1,8.57,0,Produto com defeito
+566,26193,2023-03-24,1,111.99,0,Arrependimento
+567,26196,2023-07-16,1,8.34,1,Erro na compra
+568,26210,2024-03-02,1,26.84,0,Arrependimento
+569,26453,2024-06-04,1,8.67,0,Erro na compra
+570,26492,2023-02-27,1,11.35,1,Erro na compra
+571,26566,2025-02-14,2,25.91,2,Produto diferente do esperado
+572,26669,2025-05-31,1,7.22,1,Arrependimento
+573,26676,2025-07-28,2,11.12,1,Erro na compra
+574,26736,2023-12-12,1,602.14,0,Produto com defeito
+575,26767,2025-09-02,1,9.63,0,Arrependimento
+576,26775,2023-02-15,1,270.0,0,Produto com defeito
+577,26810,2025-11-27,2,7.49,2,Produto diferente do esperado
+578,26838,2023-06-15,1,118.63,0,Produto danificado
+579,26913,2023-06-28,1,3.26,1,Produto com defeito
+580,26937,2025-09-18,1,8.03,0,Produto danificado
+581,26962,2024-08-13,1,48.5,1,Arrependimento
+582,27024,2026-01-07,1,1416.24,0,Produto diferente do esperado
+583,27108,2025-10-02,1,101.5,1,Produto com defeito
+584,27121,2023-04-10,1,5.88,0,Validade/qualidade
+585,27180,2024-04-05,1,86.49,0,Erro na compra
+586,27237,2025-11-13,1,23.87,0,Produto com defeito
+587,27258,2024-05-30,1,503.86,0,Arrependimento
+588,27279,2025-01-30,1,3845.27,0,Arrependimento
+589,27332,2025-06-11,1,6.22,0,Erro na compra
+590,27413,2025-08-31,1,268.44,0,Arrependimento
+591,27445,2025-01-09,1,16.25,0,Arrependimento
+592,27481,2023-11-04,1,34.0,0,Produto diferente do esperado
+593,27488,2023-12-16,1,29.07,0,Produto danificado
+594,27512,2024-10-05,1,27.89,1,Arrependimento
+595,27576,2023-08-01,1,25.16,0,Erro na compra
+596,27585,2024-09-10,2,43.1,0,Produto com defeito
+597,27693,2025-04-22,1,5.31,0,Produto com defeito
+598,27752,2024-04-23,1,3.56,0,Produto com defeito
+599,27770,2024-05-18,2,11.62,2,Produto danificado
+600,27839,2023-09-24,1,13.77,0,Produto com defeito
+601,27898,2026-01-23,1,74.25,0,Produto com defeito
+602,27906,2024-10-30,1,37.58,0,Produto diferente do esperado
+603,28050,2024-01-31,1,60.81,0,Erro na compra
+604,28065,2025-07-13,1,239.34,0,Produto diferente do esperado
+605,28087,2025-02-23,1,6.12,1,Validade/qualidade
+606,28107,2023-07-28,1,13.84,1,Produto com defeito
+607,28158,2023-06-11,1,214.52,1,Produto danificado
+608,28177,2023-08-30,1,87.22,0,Erro na compra
+609,28188,2025-08-15,1,557.82,0,Produto danificado
+610,28228,2023-06-08,1,13.59,0,Validade/qualidade
+611,28289,2023-04-06,2,21.58,2,Validade/qualidade
+612,28347,2024-09-12,2,59.73,0,Produto danificado
+613,28348,2024-01-20,2,11.92,0,Erro na compra
+614,28419,2024-12-19,1,20.57,1,Produto danificado
+615,28584,2023-11-24,1,502.41,1,Erro na compra
+616,28674,2023-11-22,1,16.94,0,Arrependimento
+617,28703,2024-12-22,1,26.09,0,Produto com defeito
+618,28785,2024-04-21,1,4.71,0,Produto diferente do esperado
+619,28812,2023-09-18,1,8.25,1,Produto com defeito
+620,28837,2024-11-18,1,50.94,1,Produto com defeito
+621,28937,2024-10-15,1,19.59,0,Produto com defeito
+622,28969,2023-10-23,1,1031.17,0,Produto danificado
+623,28977,2024-07-21,1,15.36,0,Erro na compra
+624,29119,2024-10-25,1,30.46,1,Validade/qualidade
+625,29124,2024-07-16,1,47.54,0,Erro na compra
+626,29167,2023-12-31,1,1273.37,1,Produto com defeito
+627,29250,2023-08-11,1,19.65,1,Erro na compra
+628,29327,2023-07-19,1,7.12,0,Arrependimento
+629,29483,2024-09-01,1,26.3,1,Arrependimento
+630,29519,2023-08-11,1,27.74,1,Produto danificado
+631,29661,2024-08-19,1,8.56,0,Produto danificado
+632,29707,2025-10-14,1,115.29,1,Erro na compra
+633,29727,2023-08-06,1,245.7,1,Arrependimento
+634,29738,2024-03-13,2,926.46,0,Produto danificado
+635,29743,2024-12-07,1,8.24,0,Erro na compra
+636,29872,2023-07-07,1,56.85,1,Produto danificado
+637,29886,2025-11-28,1,3444.16,0,Arrependimento
+638,30001,2023-08-26,2,63.41,0,Produto danificado
+639,30005,2024-03-19,1,17.72,0,Produto com defeito
+640,30024,2025-08-18,1,47.47,1,Arrependimento
+641,30041,2023-04-28,1,380.51,1,Produto com defeito
+642,30060,2023-11-30,1,21.62,1,Erro na compra
+643,30066,2023-06-06,2,1512.64,1,Produto diferente do esperado
+644,30098,2025-11-14,2,85.53,0,Produto danificado
+645,30158,2024-10-30,1,9.37,1,Validade/qualidade
+646,30221,2025-03-25,1,58.76,0,Produto diferente do esperado
+647,30247,2023-05-04,1,7.82,1,Produto diferente do esperado
+648,30252,2025-11-08,1,63.86,0,Arrependimento
+649,30263,2024-04-27,1,186.28,1,Arrependimento
+650,30313,2024-04-03,1,9.22,0,Arrependimento
+651,30337,2025-04-26,1,121.59,1,Arrependimento
+652,30339,2023-07-14,1,12.9,1,Produto danificado
+653,30374,2024-08-12,1,613.53,1,Produto diferente do esperado
+654,30442,2023-09-27,1,28.11,0,Validade/qualidade
+655,30604,2025-08-18,2,55.8,2,Validade/qualidade
+656,30694,2025-12-28,3,33.39,2,Produto danificado
+657,30711,2024-04-09,1,14.62,0,Produto diferente do esperado
+658,30719,2025-04-03,1,11.07,1,Produto com defeito
+659,30762,2025-08-14,1,9.9,1,Produto diferente do esperado
+660,30940,2025-12-20,1,24.88,0,Arrependimento
+661,30966,2025-04-11,1,13.72,1,Erro na compra
+662,30983,2023-07-27,1,1136.57,0,Produto danificado
+663,31019,2023-07-22,1,21.35,1,Arrependimento
+664,31025,2024-01-12,1,9.96,0,Arrependimento
+665,31088,2025-05-05,1,42.34,0,Produto danificado
+666,31096,2023-03-08,1,12.79,0,Produto diferente do esperado
+667,31146,2024-02-09,1,533.9,0,Produto danificado
+668,31163,2024-07-28,1,298.93,1,Produto com defeito
+669,31224,2023-03-11,1,4.74,0,Produto danificado
+670,31241,2024-08-05,1,4.92,1,Erro na compra
+671,31267,2024-04-10,2,968.38,1,Produto diferente do esperado
+672,31299,2023-12-23,1,106.34,1,Produto com defeito
+673,31303,2023-05-27,1,24.29,0,Produto com defeito
+674,31359,2025-07-08,1,208.81,1,Erro na compra
+675,31367,2025-12-07,1,1642.15,1,Produto diferente do esperado
+676,31493,2024-04-23,2,222.62,2,Produto com defeito
+677,31535,2025-06-13,1,172.45,1,Arrependimento
+678,31578,2023-05-14,2,21.62,2,Erro na compra
+679,31586,2023-11-08,2,985.64,1,Erro na compra
+680,31747,2023-09-08,1,27.09,1,Produto com defeito
+681,31786,2023-03-23,2,7663.08,2,Erro na compra
+682,31814,2023-06-07,1,296.01,0,Validade/qualidade
+683,32031,2023-02-28,1,3.42,0,Produto diferente do esperado
+684,32049,2023-10-13,2,13.67,2,Produto com defeito
+685,32090,2024-02-03,1,23.72,0,Arrependimento
+686,32177,2025-12-20,1,8.91,1,Produto diferente do esperado
+687,32183,2023-03-29,1,32.43,0,Produto diferente do esperado
+688,32296,2023-04-27,2,14.46,2,Erro na compra
+689,32388,2024-06-02,1,167.8,0,Erro na compra
+690,32400,2025-01-19,1,89.0,1,Produto diferente do esperado
+691,32518,2024-08-25,1,9.36,0,Arrependimento
+692,32563,2023-08-02,1,13.65,1,Produto danificado
+693,32569,2025-11-26,2,41.28,1,Produto diferente do esperado
+694,32642,2023-09-27,1,25.4,1,Erro na compra
+695,32766,2023-04-08,3,3030.51,3,Erro na compra
+696,32769,2025-06-06,1,82.52,1,Produto danificado
+697,32839,2025-03-26,1,8.68,0,Arrependimento
+698,32908,2024-08-04,1,504.34,0,Produto danificado
+699,32909,2023-03-29,1,3.91,1,Produto com defeito
+700,32910,2024-07-27,1,28.46,0,Produto diferente do esperado
+701,32918,2024-09-16,1,4.45,1,Erro na compra
+702,32953,2025-07-04,1,4.27,0,Produto danificado
+703,32956,2025-10-14,1,295.51,1,Produto danificado
+704,32981,2024-07-26,1,140.69,1,Arrependimento
+705,33000,2023-10-10,1,592.91,1,Produto diferente do esperado
+706,33022,2025-05-28,1,24.09,1,Erro na compra
+707,33128,2023-04-22,1,808.27,0,Arrependimento
+708,33154,2023-02-21,1,9.93,1,Erro na compra
+709,33176,2025-10-17,1,127.2,0,Produto diferente do esperado
+710,33239,2025-03-11,1,168.72,0,Arrependimento
+711,33259,2024-11-09,1,3965.39,0,Erro na compra
+712,33264,2023-06-26,1,27.6,0,Produto danificado
+713,33276,2023-08-05,1,312.02,0,Produto com defeito
+714,33285,2024-10-28,1,15.6,0,Produto com defeito
+715,33318,2025-02-01,1,258.12,1,Produto com defeito
+716,33342,2023-03-08,2,58.02,1,Arrependimento
+717,33378,2023-04-20,1,84.96,0,Produto danificado
+718,33403,2023-05-24,1,44.58,1,Erro na compra
+719,33488,2023-12-07,1,280.23,0,Produto diferente do esperado
+720,33500,2024-01-26,2,6.43,0,Validade/qualidade
+721,33507,2024-09-16,1,12.82,0,Erro na compra
+722,33581,2023-03-04,1,82.39,0,Produto danificado
+723,33597,2023-06-18,1,4.89,1,Produto danificado
+724,33600,2023-06-23,1,14.97,1,Arrependimento
+725,33629,2023-07-30,1,91.78,1,Produto com defeito
+726,33676,2024-05-24,1,12.09,0,Validade/qualidade
+727,33721,2023-10-09,1,46.65,0,Produto danificado
+728,33776,2024-03-09,1,11.49,1,Produto diferente do esperado
+729,33812,2026-01-07,1,14.96,1,Erro na compra
+730,33881,2024-10-01,2,23.9,2,Produto diferente do esperado
+731,33914,2025-05-14,2,10.96,0,Erro na compra
+732,33969,2025-10-07,1,1170.2,0,Produto diferente do esperado
+733,33974,2025-02-14,1,17.42,1,Arrependimento
+734,33996,2024-08-06,1,99.08,0,Produto danificado
+735,34023,2023-12-09,1,6.05,1,Produto com defeito
+736,34080,2025-12-29,1,25.38,1,Produto diferente do esperado
+737,34112,2025-03-04,2,47.19,0,Produto com defeito
+738,34115,2025-07-01,1,24.9,0,Produto diferente do esperado
+739,34160,2024-12-06,1,26.05,0,Produto diferente do esperado
+740,34346,2024-12-10,2,241.36,1,Produto danificado
+741,34476,2023-04-20,1,15.28,1,Arrependimento
+742,34553,2023-08-04,1,808.7,1,Produto com defeito
+743,34714,2025-09-13,3,18.08,0,Produto danificado
+744,34755,2025-10-05,1,9.44,1,Produto danificado
+745,34788,2025-05-17,1,3.34,0,Arrependimento
+746,34824,2024-01-05,1,18.58,0,Erro na compra
+747,34933,2023-11-25,1,1088.43,0,Produto danificado
+748,34947,2025-08-13,1,96.98,0,Validade/qualidade
+749,35031,2024-02-10,1,12.71,0,Erro na compra
+750,35052,2025-01-07,1,11.76,1,Produto diferente do esperado
+751,35072,2023-08-20,4,30.63,1,Produto danificado
+752,35084,2025-04-01,1,14.22,0,Produto diferente do esperado
+753,35172,2023-08-15,1,5.2,0,Erro na compra
+754,35213,2023-04-22,2,50.7,0,Erro na compra
+755,35289,2023-12-23,1,18.46,1,Produto diferente do esperado
+756,35362,2024-07-18,1,15.35,1,Erro na compra
+757,35380,2025-03-08,1,25.37,0,Arrependimento
+758,35432,2024-11-19,1,26.18,1,Produto danificado
+759,35439,2025-06-04,1,15.51,0,Produto diferente do esperado
+760,35491,2025-05-13,1,211.0,1,Produto com defeito
+761,35510,2024-06-19,1,5.1,0,Validade/qualidade
+762,35662,2023-10-13,1,27.71,0,Arrependimento
+763,35929,2024-03-09,1,1396.04,1,Produto com defeito
+764,36274,2023-04-07,1,254.0,0,Erro na compra
+765,36338,2023-12-29,2,12.66,0,Produto danificado
+766,36370,2024-07-09,2,515.2,2,Erro na compra
+767,36460,2025-03-21,1,23.07,0,Produto diferente do esperado
+768,36558,2025-06-15,1,26.38,1,Produto danificado
+769,36573,2023-02-08,1,14.36,1,Produto com defeito
+770,36627,2024-02-17,1,191.32,1,Produto com defeito
+771,36678,2023-07-04,2,49.26,2,Erro na compra
+772,36688,2025-11-21,1,9.62,1,Produto danificado
+773,36727,2023-09-01,1,5.5,1,Erro na compra
+774,36745,2024-09-12,1,14.17,1,Erro na compra
+775,36748,2025-05-10,1,605.23,0,Arrependimento
+776,36844,2025-10-28,1,1410.86,1,Produto danificado
+777,36848,2023-02-12,1,23.34,1,Produto diferente do esperado
+778,36890,2024-12-21,1,16.58,0,Produto com defeito
+779,36913,2023-12-06,1,93.72,1,Arrependimento
+780,36981,2023-08-30,1,24.32,1,Produto com defeito
+781,37040,2025-12-12,2,94.7,0,Produto danificado
+782,37061,2023-06-18,1,126.02,1,Produto danificado
+783,37067,2024-10-19,2,19.8,0,Validade/qualidade
+784,37081,2023-12-30,1,328.47,1,Produto com defeito
+785,37094,2025-02-13,1,1350.81,0,Arrependimento
+786,37378,2023-09-21,1,6.17,0,Arrependimento
+787,37392,2025-03-13,1,128.1,0,Erro na compra
+788,37468,2024-12-07,1,6.43,0,Erro na compra
+789,37534,2024-12-27,2,1557.64,2,Validade/qualidade
+790,37559,2025-07-05,1,16.01,0,Produto com defeito
+791,37628,2023-04-30,2,34.79,1,Produto com defeito
+792,37701,2025-04-24,2,10.1,2,Erro na compra
+793,37703,2023-09-27,1,4.78,1,Erro na compra
+794,37730,2024-07-30,1,20.93,0,Produto com defeito
+795,37812,2023-06-06,2,29.9,1,Erro na compra
+796,37929,2026-01-19,2,180.14,1,Produto com defeito
+797,38003,2023-03-23,1,10.53,1,Produto danificado
+798,38022,2024-10-22,1,911.1,0,Produto com defeito
+799,38027,2025-06-20,1,145.13,1,Erro na compra
+800,38034,2025-04-26,1,1246.18,0,Produto diferente do esperado
+801,38057,2025-04-03,1,26.28,0,Produto diferente do esperado
+802,38127,2023-07-04,2,117.58,2,Produto diferente do esperado
+803,38134,2025-09-28,1,3.93,0,Produto com defeito
+804,38206,2024-04-01,2,518.2,0,Produto danificado
+805,38293,2023-02-18,1,7.83,1,Produto danificado
+806,38409,2023-06-05,1,28.8,1,Arrependimento
+807,38508,2023-02-16,1,7.67,1,Produto com defeito
+808,38595,2025-12-10,1,11.28,1,Erro na compra
+809,38674,2024-07-26,1,65.8,0,Produto diferente do esperado
+810,38700,2025-09-03,1,9.17,1,Produto diferente do esperado
+811,38761,2024-10-02,2,20.05,1,Produto danificado
+812,38967,2025-04-02,1,31.46,0,Produto danificado
+813,39050,2024-08-24,2,16.34,0,Produto diferente do esperado
+814,39059,2023-03-02,1,4.75,1,Validade/qualidade
+815,39265,2025-01-22,2,78.16,0,Validade/qualidade
+816,39361,2025-03-30,1,389.89,1,Produto com defeito
+817,39365,2026-01-08,1,12.22,0,Erro na compra
+818,39396,2025-07-14,1,10.08,1,Validade/qualidade
+819,39491,2024-01-31,1,27.04,1,Produto diferente do esperado
+820,39552,2025-07-04,1,1400.12,0,Erro na compra
+821,39573,2025-07-21,1,16.87,1,Produto com defeito
+822,39597,2023-12-14,1,3.47,0,Arrependimento
+823,39632,2024-03-02,1,8.83,1,Erro na compra
+824,39642,2024-06-10,1,12.73,1,Produto com defeito
+825,39691,2025-05-07,1,11.63,1,Produto diferente do esperado
+826,39816,2025-11-22,1,30.8,0,Erro na compra
+827,39821,2025-02-09,1,95.78,0,Produto com defeito
+828,39942,2025-08-15,1,128.13,1,Arrependimento
+829,39987,2023-12-13,1,182.27,0,Arrependimento
+830,40039,2023-03-23,1,1247.31,1,Arrependimento
+831,40051,2025-06-26,2,12.58,1,Produto diferente do esperado
+832,40052,2025-11-18,1,4.19,1,Produto com defeito
+833,40272,2023-11-08,1,279.19,1,Produto danificado
+834,40392,2025-07-16,1,5.12,1,Arrependimento
+835,40474,2025-07-09,1,116.17,1,Produto danificado
+836,40590,2023-03-22,1,13.01,0,Produto danificado
+837,40617,2025-12-11,1,2.92,0,Produto com defeito
+838,40676,2023-12-19,1,26.68,0,Erro na compra
+839,40683,2025-06-07,2,57.88,0,Produto danificado
+840,40720,2025-10-25,1,6.03,0,Produto danificado
+841,40736,2025-10-18,1,13.61,1,Produto diferente do esperado
+842,40737,2025-09-23,1,10.24,0,Arrependimento
+843,40782,2023-02-11,1,4.79,1,Validade/qualidade
+844,40796,2025-01-16,1,378.54,1,Produto diferente do esperado
+845,40870,2024-10-05,1,17.55,1,Produto com defeito
+846,40873,2024-05-26,1,6.34,0,Produto com defeito
+847,40908,2024-07-23,1,283.04,0,Produto diferente do esperado
+848,40973,2025-10-09,1,10.4,0,Produto danificado
+849,40977,2023-09-04,1,10.72,0,Arrependimento
+850,41001,2024-10-16,1,5.12,0,Erro na compra
+851,41171,2025-01-11,2,153.93,0,Produto danificado
+852,41199,2026-01-09,2,47.47,0,Validade/qualidade
+853,41450,2024-09-25,1,10.71,1,Produto com defeito
+854,41459,2025-09-22,1,103.93,0,Produto danificado
+855,41475,2025-11-30,1,179.51,0,Produto diferente do esperado
+856,41511,2025-10-23,2,1003.82,2,Produto com defeito
+857,41529,2025-02-11,2,179.66,2,Erro na compra
+858,41642,2024-12-21,2,71.5,2,Produto diferente do esperado
+859,41745,2023-08-15,1,5.18,1,Produto com defeito
+860,41746,2023-03-15,1,823.13,0,Produto diferente do esperado
+861,41758,2023-02-14,2,641.96,0,Erro na compra
+862,41764,2024-12-09,1,5.81,0,Erro na compra
+863,41772,2025-06-04,1,13.73,1,Produto danificado
+864,41785,2025-10-28,1,5.59,1,Produto danificado
+865,41812,2024-04-14,1,15.75,0,Produto com defeito
+866,41821,2024-10-10,1,90.54,0,Produto diferente do esperado
+867,41927,2023-01-13,1,18.34,1,Produto danificado
+868,41998,2023-10-23,2,17.43,0,Validade/qualidade
+869,42132,2025-01-10,2,127.73,0,Arrependimento
+870,42151,2023-10-19,1,4.74,0,Produto com defeito
+871,42203,2024-06-26,1,6.14,1,Produto danificado
+872,42279,2023-12-09,1,19.13,1,Produto diferente do esperado
+873,42343,2023-12-30,1,259.69,1,Arrependimento
+874,42389,2025-04-20,1,5.67,1,Produto com defeito
+875,42392,2024-03-22,1,4.06,1,Produto danificado
+876,42407,2025-01-02,1,4.59,0,Produto com defeito
+877,42465,2023-09-23,1,5.81,0,Validade/qualidade
+878,42472,2023-12-06,1,178.44,1,Erro na compra
+879,42508,2025-02-24,1,88.0,0,Produto com defeito
+880,42787,2024-08-04,1,29.81,1,Erro na compra
+881,42839,2025-06-05,1,278.52,0,Produto danificado
+882,42902,2023-02-17,2,6676.87,1,Arrependimento
+883,42996,2024-05-31,2,228.08,0,Arrependimento
+884,43069,2024-05-01,1,14.7,0,Erro na compra
+885,43079,2023-12-25,1,11.1,0,Erro na compra
+886,43116,2025-12-28,1,4.02,0,Erro na compra
+887,43125,2025-05-20,1,5.16,0,Produto com defeito
+888,43158,2025-06-25,1,14.22,1,Produto diferente do esperado
+889,43184,2023-06-15,1,10.22,0,Produto diferente do esperado
+890,43288,2023-08-20,1,4.03,1,Produto danificado
+891,43289,2023-01-15,1,18.79,0,Produto com defeito
+892,43408,2024-05-26,1,7.38,0,Produto com defeito
+893,43428,2023-05-20,2,50.46,0,Produto diferente do esperado
+894,43430,2025-08-10,2,8252.32,2,Produto diferente do esperado
+895,43556,2024-04-04,1,39.3,1,Arrependimento
+896,43557,2025-11-30,1,29.34,0,Produto diferente do esperado
+897,43580,2023-10-08,2,1142.52,0,Produto danificado
+898,43713,2023-04-20,1,23.51,0,Erro na compra
+899,43783,2023-10-05,3,71.74,0,Produto com defeito
+900,43838,2025-12-01,1,7.45,1,Erro na compra
+901,43911,2023-05-08,1,51.81,0,Arrependimento
+902,43917,2024-03-08,2,11.2,2,Validade/qualidade
+903,44003,2025-08-03,2,15.86,0,Erro na compra
+904,44028,2023-07-05,2,8246.42,0,Produto diferente do esperado
+905,44095,2024-11-03,1,8.7,1,Produto com defeito
+906,44135,2023-09-13,1,6.16,0,Erro na compra
+907,44154,2024-02-18,1,8.85,1,Arrependimento
+908,44155,2026-01-11,1,13.02,1,Produto com defeito
+909,44168,2025-11-10,1,33.97,0,Produto com defeito
+910,44176,2025-07-15,1,4.19,1,Produto danificado
+911,44271,2024-01-07,1,7.45,0,Erro na compra
+912,44322,2025-03-18,1,226.53,0,Produto danificado
+913,44599,2025-12-14,1,9.6,0,Produto diferente do esperado
+914,44650,2025-11-04,1,13.97,1,Erro na compra
+915,44716,2023-07-19,1,300.27,1,Produto diferente do esperado
+916,44826,2025-07-21,2,10.43,1,Arrependimento
+917,44883,2024-05-28,1,7.86,1,Produto danificado
+918,44927,2024-06-01,1,213.78,1,Produto com defeito
+919,45002,2025-02-08,1,4.76,1,Produto com defeito
+920,45075,2024-04-06,2,37.59,2,Erro na compra
+921,45104,2023-12-25,1,11.73,0,Produto danificado
+922,45210,2024-05-27,1,18.58,1,Erro na compra
+923,45298,2025-10-19,1,3.91,0,Produto diferente do esperado
+924,45399,2023-07-05,1,22.5,0,Produto danificado
+925,45411,2024-04-22,1,28.73,0,Arrependimento
+926,45434,2025-11-22,1,1039.92,1,Produto diferente do esperado
+927,45435,2024-11-05,1,6.46,0,Arrependimento
+928,45477,2025-03-03,2,183.63,1,Produto danificado
+929,45498,2025-03-30,1,18.94,1,Produto diferente do esperado
+930,45510,2023-08-29,1,153.85,0,Produto danificado
+931,45538,2023-04-25,1,12.87,1,Produto diferente do esperado
+932,45620,2024-10-29,1,5.42,0,Validade/qualidade
+933,45760,2025-10-28,1,11.79,0,Produto danificado
+934,45778,2023-08-06,2,54.82,2,Produto danificado
+935,45965,2023-07-06,2,22.47,0,Produto danificado
+936,46002,2023-03-15,2,36.85,0,Produto danificado
+937,46014,2023-12-28,1,23.69,0,Erro na compra
+938,46022,2023-04-08,1,9.88,1,Erro na compra
+939,46089,2024-12-23,1,5.53,0,Erro na compra
+940,46118,2025-10-29,2,43.12,0,Arrependimento
+941,46142,2024-09-27,1,73.74,1,Erro na compra
+942,46158,2025-09-02,1,1105.98,1,Produto diferente do esperado
+943,46179,2023-10-30,1,2.6,1,Produto com defeito
+944,46197,2025-12-06,1,19.86,0,Produto com defeito
+945,46212,2025-12-13,1,5.53,0,Produto diferente do esperado
+946,46258,2025-04-01,3,47.4,1,Arrependimento
+947,46276,2024-07-09,1,28.39,1,Produto diferente do esperado
+948,46287,2024-05-21,1,1231.03,0,Erro na compra
+949,46412,2024-10-17,1,19.81,1,Produto diferente do esperado
+950,46428,2024-03-29,1,7.92,1,Erro na compra
+951,46517,2025-11-02,1,6.84,0,Produto diferente do esperado
+952,46576,2025-04-11,1,3.29,0,Produto diferente do esperado
+953,46618,2025-09-18,1,10.58,1,Produto com defeito
+954,46625,2024-02-24,1,22.72,0,Produto diferente do esperado
+955,46644,2025-04-18,1,16.75,1,Produto diferente do esperado
+956,46709,2023-06-11,1,5.22,0,Erro na compra
+957,46802,2024-06-02,1,12.12,1,Arrependimento
+958,46862,2023-06-30,2,27.88,1,Produto com defeito
+959,46878,2023-05-03,1,46.66,1,Produto com defeito
+960,46990,2025-12-14,1,8.9,1,Produto diferente do esperado
+961,47012,2023-05-21,1,7.94,0,Produto diferente do esperado
+962,47100,2025-11-02,1,264.35,0,Produto com defeito
+963,47247,2025-01-06,1,116.05,1,Produto com defeito
+964,47292,2024-10-09,1,63.23,0,Arrependimento
+965,47316,2025-04-12,2,16.05,2,Produto com defeito
+966,47418,2025-05-06,1,33.81,1,Produto danificado
+967,47422,2024-12-08,1,116.47,0,Produto danificado
+968,47489,2024-06-07,2,184.13,0,Produto danificado
+969,47538,2025-10-11,1,8.46,0,Erro na compra
+970,47553,2025-05-09,1,13.52,0,Erro na compra
+971,47599,2024-01-28,1,127.6,1,Produto com defeito
+972,47602,2023-12-26,2,111.98,0,Erro na compra
+973,47631,2025-01-13,1,105.04,1,Produto com defeito
+974,47638,2023-06-30,1,19.34,1,Produto diferente do esperado
+975,47644,2025-07-24,2,49.86,1,Produto com defeito
+976,47720,2023-01-18,1,16.52,1,Arrependimento
+977,47749,2025-12-16,2,112.16,1,Arrependimento
+978,47810,2024-07-21,2,19.04,0,Produto danificado
+979,47937,2023-11-12,1,5.62,1,Produto diferente do esperado
+980,48032,2024-02-26,1,4.95,0,Produto diferente do esperado
+981,48111,2024-01-17,1,18.39,1,Arrependimento
+982,48160,2023-07-19,1,7.35,1,Arrependimento
+983,48201,2024-12-29,1,12.81,1,Produto com defeito
+984,48221,2025-07-16,1,141.99,0,Produto com defeito
+985,48227,2024-07-07,1,22.54,1,Produto com defeito
+986,48297,2024-10-16,1,25.3,0,Produto com defeito
+987,48307,2025-07-17,1,11.21,1,Produto danificado
+988,48319,2023-04-08,1,12.82,0,Produto danificado
+989,48392,2023-12-20,1,25.2,0,Produto diferente do esperado
+990,48489,2024-06-05,1,9.89,0,Erro na compra
+991,48547,2025-04-27,2,5885.82,1,Produto com defeito
+992,48577,2024-06-11,1,5.81,1,Produto danificado
+993,48585,2025-07-04,1,50.77,1,Produto danificado
+994,48598,2025-01-07,1,56.61,0,Erro na compra
+995,48641,2025-11-07,1,5.37,0,Erro na compra
+996,48650,2024-05-02,3,26.4,2,Produto com defeito
+997,48663,2023-12-31,1,19.71,1,Produto diferente do esperado
+998,48692,2024-11-21,2,1016.52,0,Arrependimento
+999,48723,2024-07-24,1,18.12,0,Produto diferente do esperado
+1000,48771,2024-07-20,1,22.91,1,Produto diferente do esperado
+1001,48789,2025-04-27,1,8.37,1,Produto com defeito
+1002,48822,2023-11-29,1,7.22,0,Arrependimento
+1003,48888,2026-01-05,2,1171.16,1,Produto diferente do esperado
+1004,48929,2024-09-24,2,58.0,2,Produto com defeito
+1005,48945,2025-08-22,1,401.81,0,Produto danificado
+1006,48994,2024-01-17,1,9.56,1,Erro na compra
+1007,49000,2025-09-27,1,349.8,1,Produto com defeito
+1008,49001,2025-11-28,2,15.47,2,Produto danificado
+1009,49023,2024-12-03,1,534.92,1,Erro na compra
+1010,49063,2025-01-31,1,888.51,0,Produto danificado
+1011,49078,2025-03-21,1,140.12,0,Arrependimento
+1012,49138,2024-11-24,1,26.76,1,Produto diferente do esperado
+1013,49257,2024-08-12,2,11.71,0,Produto diferente do esperado
+1014,49326,2024-08-31,2,54.12,1,Produto danificado
+1015,49363,2025-07-26,1,10.13,1,Produto com defeito
+1016,49419,2025-09-06,1,291.58,0,Arrependimento
+1017,49491,2023-06-25,1,17.7,0,Produto com defeito
+1018,49510,2024-12-11,2,9030.48,1,Erro na compra
+1019,49513,2024-03-11,4,1114.68,3,Arrependimento
+1020,49531,2025-09-04,1,53.32,0,Arrependimento
+1021,49564,2024-07-08,1,1347.27,0,Produto diferente do esperado
+1022,49594,2025-11-01,1,23.86,1,Produto danificado
+1023,49704,2023-09-03,2,220.78,0,Erro na compra
+1024,49731,2025-05-12,2,1081.5,0,Arrependimento
+1025,49735,2025-08-29,1,3.18,1,Erro na compra
+1026,49783,2023-04-12,1,8.49,0,Produto com defeito
+1027,49818,2023-04-30,1,20.33,1,Produto danificado
+1028,49841,2024-02-01,1,9.18,0,Produto com defeito
+1029,49922,2024-02-12,1,1495.54,0,Produto danificado
+1030,49943,2023-02-12,3,25.38,0,Produto com defeito
+1031,49963,2025-07-20,1,93.65,1,Arrependimento
+1032,49983,2024-06-12,1,25.77,1,Produto com defeito
+1033,49987,2025-09-27,1,1463.46,0,Produto com defeito
+1034,50083,2025-05-03,2,26.8,2,Produto diferente do esperado
+1035,50274,2025-11-06,1,38.92,1,Produto danificado
+1036,50341,2024-01-27,1,30.04,1,Produto com defeito
+1037,50384,2023-11-25,1,458.66,1,Produto com defeito
+1038,50399,2024-08-29,1,850.61,0,Produto com defeito
+1039,50455,2025-04-03,1,416.39,0,Produto danificado
+1040,50532,2024-08-15,1,513.53,0,Produto danificado
+1041,50534,2025-05-17,1,27.58,0,Produto com defeito
+1042,50541,2025-05-28,1,96.1,1,Produto danificado
+1043,50561,2024-01-11,1,1185.33,1,Produto com defeito
+1044,50609,2023-06-12,1,10.23,0,Produto com defeito
+1045,50632,2025-02-12,1,3988.93,0,Produto danificado
+1046,50761,2025-06-04,1,45.35,0,Produto com defeito
+1047,50767,2025-11-02,1,14.24,1,Produto diferente do esperado
+1048,50941,2023-11-25,1,8.33,0,Produto com defeito
+1049,50970,2025-03-17,1,13.27,0,Erro na compra
+1050,50974,2026-01-19,1,33.94,1,Produto com defeito
+1051,51033,2024-12-04,1,2.62,1,Arrependimento
+1052,51141,2025-06-18,1,388.58,1,Produto com defeito
+1053,51183,2024-05-08,1,150.46,0,Produto danificado
+1054,51274,2025-10-01,1,29.04,1,Produto com defeito
+1055,51322,2025-04-20,1,26.79,0,Validade/qualidade
+1056,51426,2023-05-30,1,3.95,0,Produto com defeito
+1057,51486,2025-11-16,1,290.95,0,Produto diferente do esperado
+1058,51542,2023-11-16,1,390.53,1,Produto diferente do esperado
+1059,51543,2025-06-04,1,14.72,0,Produto danificado
+1060,51549,2024-02-16,1,18.09,0,Erro na compra
+1061,51624,2024-07-04,1,7.86,1,Arrependimento
+1062,51641,2025-01-26,1,5.04,1,Produto danificado
+1063,51660,2024-08-09,1,18.44,0,Erro na compra
+1064,51669,2025-03-14,1,163.63,1,Produto com defeito
+1065,51725,2023-08-14,1,15.27,0,Arrependimento
+1066,51754,2025-02-17,1,3655.87,1,Produto danificado
+1067,51760,2023-07-01,2,10.74,1,Arrependimento
+1068,51787,2023-03-09,1,7.06,1,Erro na compra
+1069,51829,2025-09-29,1,9.74,0,Produto danificado
+1070,51904,2023-09-22,2,7.78,1,Produto danificado
+1071,51956,2023-09-22,1,25.67,0,Erro na compra
+1072,51973,2023-09-03,1,14.63,0,Produto com defeito
+1073,52066,2023-07-10,1,23.8,1,Produto com defeito
+1074,52107,2025-12-08,2,10.7,2,Produto com defeito
+1075,52125,2025-08-26,2,215.24,1,Produto com defeito
+1076,52150,2025-09-26,2,572.73,1,Produto com defeito
+1077,52163,2024-08-21,2,43.66,2,Produto com defeito
+1078,52189,2025-07-28,1,27.89,1,Produto com defeito
+1079,52213,2024-10-26,1,764.79,1,Produto danificado
+1080,52303,2024-05-18,1,19.33,1,Arrependimento
+1081,52314,2025-08-29,1,15.82,0,Produto com defeito
+1082,52328,2023-09-28,1,15.76,1,Arrependimento
+1083,52332,2023-06-08,1,7.09,0,Produto diferente do esperado
+1084,52340,2026-01-19,1,6.63,0,Produto com defeito
+1085,52417,2023-05-25,1,4.73,0,Produto diferente do esperado
+1086,52483,2023-05-07,1,133.89,0,Arrependimento
+1087,52522,2025-02-03,1,120.06,0,Erro na compra
+1088,52542,2024-07-12,2,25.11,1,Erro na compra
+1089,52620,2024-08-08,1,4355.27,0,Erro na compra
+1090,52757,2024-10-19,1,14.62,0,Produto danificado
+1091,52826,2025-02-15,2,61.14,1,Produto com defeito
+1092,52881,2023-08-25,1,18.72,1,Validade/qualidade
+1093,53055,2025-01-18,1,8.08,0,Erro na compra
+1094,53123,2025-09-27,1,65.81,0,Produto com defeito
+1095,53216,2024-08-04,2,703.38,1,Erro na compra
+1096,53315,2024-06-11,1,8.38,0,Validade/qualidade
+1097,53350,2023-03-31,1,496.57,0,Produto com defeito
+1098,53402,2025-12-26,1,6.71,0,Produto danificado
+1099,53430,2023-03-20,1,285.23,1,Arrependimento
+1100,53446,2024-10-24,1,274.03,0,Arrependimento
+1101,53466,2025-08-06,1,107.32,1,Erro na compra
+1102,53476,2023-02-08,3,80.25,0,Produto danificado
+1103,53539,2024-10-24,1,28.97,0,Produto diferente do esperado
+1104,53552,2023-06-28,1,13.12,1,Produto com defeito
+1105,53625,2023-06-21,1,22.88,0,Produto danificado
+1106,53648,2023-05-29,1,23.02,1,Produto diferente do esperado
+1107,53729,2023-01-20,1,19.35,0,Produto com defeito
+1108,53791,2023-08-18,1,18.61,1,Arrependimento
+1109,53924,2023-09-09,3,1412.37,1,Produto diferente do esperado
+1110,53963,2025-08-08,1,534.06,1,Produto danificado
+1111,53966,2025-12-14,1,5.55,0,Erro na compra
+1112,53968,2024-02-29,1,8.65,0,Produto com defeito
+1113,54008,2026-01-11,1,49.43,0,Produto com defeito
+1114,54072,2025-06-05,1,5.7,1,Produto danificado
+1115,54188,2023-11-24,1,554.95,0,Produto danificado
+1116,54217,2024-01-29,1,40.54,0,Arrependimento
+1117,54240,2023-12-16,2,4368.72,2,Arrependimento
+1118,54244,2025-01-04,1,21.27,0,Produto com defeito
+1119,54301,2023-02-04,1,7.39,1,Erro na compra
+1120,54348,2024-10-24,1,6.21,0,Validade/qualidade
+1121,54437,2025-12-26,1,5.73,0,Produto com defeito
+1122,54448,2023-06-10,1,27.02,1,Arrependimento
+1123,54458,2024-02-23,1,6.76,0,Produto com defeito
+1124,54501,2025-09-15,1,8.85,0,Produto com defeito
+1125,54540,2023-12-07,3,648.57,1,Produto danificado
+1126,54571,2025-07-26,1,14.29,1,Erro na compra
+1127,54614,2025-08-06,1,426.59,0,Produto diferente do esperado
+1128,54629,2025-07-03,1,14.37,1,Validade/qualidade
+1129,54636,2024-07-27,2,377.39,2,Validade/qualidade
+1130,54649,2023-07-19,1,2.81,1,Produto com defeito
+1131,54692,2023-07-01,2,38.73,0,Produto danificado
+1132,54778,2025-06-25,2,25.36,0,Erro na compra
+1133,54833,2025-10-24,1,55.37,0,Produto diferente do esperado
+1134,54864,2023-05-07,1,148.43,1,Validade/qualidade
+1135,54868,2025-01-15,1,69.44,1,Produto diferente do esperado
+1136,54880,2025-08-02,1,11.6,0,Produto diferente do esperado
+1137,54882,2024-09-06,1,211.22,1,Erro na compra
+1138,54899,2025-06-23,2,29.06,2,Validade/qualidade
+1139,54923,2024-04-30,2,10.08,0,Arrependimento
+1140,54957,2024-08-25,2,1670.22,1,Produto diferente do esperado
+1141,55135,2023-12-14,1,39.6,0,Arrependimento
+1142,55211,2024-09-22,1,2527.1,1,Produto diferente do esperado
+1143,55231,2025-01-05,1,38.88,1,Erro na compra
+1144,55308,2023-06-11,1,278.85,1,Produto diferente do esperado
+1145,55364,2024-09-12,1,6.6,0,Produto danificado
+1146,55393,2025-06-10,1,11.12,1,Produto com defeito
+1147,55445,2024-04-02,1,15.76,1,Arrependimento
+1148,55514,2023-01-15,3,78.54,1,Produto com defeito
+1149,55577,2025-08-24,2,35.86,1,Produto diferente do esperado
+1150,55591,2023-12-23,1,268.78,1,Produto danificado
+1151,55695,2024-12-27,1,4.8,0,Arrependimento
+1152,55720,2023-08-27,1,27.71,0,Arrependimento
+1153,55831,2025-10-29,1,205.22,1,Arrependimento
+1154,55877,2023-02-04,2,168.44,0,Produto diferente do esperado
+1155,55902,2024-08-03,1,113.87,0,Arrependimento
+1156,55915,2023-07-16,1,24.41,0,Arrependimento
+1157,55947,2023-06-21,2,3172.39,0,Arrependimento
+1158,55952,2024-05-08,1,240.65,1,Produto diferente do esperado
+1159,55978,2025-07-11,2,21.42,1,Arrependimento
+1160,56076,2023-06-03,1,231.74,1,Erro na compra
+1161,56079,2024-08-06,2,320.14,0,Produto com defeito
+1162,56083,2023-11-30,1,234.74,1,Arrependimento
+1163,56155,2024-05-25,1,51.3,0,Produto danificado
+1164,56195,2023-02-13,2,37.6,0,Produto danificado
+1165,56220,2024-02-02,1,4030.39,0,Produto diferente do esperado
+1166,56288,2024-09-17,1,14.33,0,Arrependimento
+1167,56313,2023-09-28,1,8.01,1,Arrependimento
+1168,56373,2024-06-10,1,16.2,0,Produto diferente do esperado
+1169,56493,2023-10-18,1,414.52,1,Erro na compra
+1170,56516,2024-06-08,1,217.01,1,Produto com defeito
+1171,56662,2025-12-03,1,4.95,1,Produto danificado
+1172,56681,2025-02-09,1,10.12,1,Validade/qualidade
+1173,56752,2024-07-11,1,121.77,0,Produto danificado
+1174,56884,2025-03-03,1,81.54,1,Produto com defeito
+1175,56901,2024-06-19,1,12.48,1,Produto danificado
+1176,56904,2024-08-27,2,85.46,2,Produto danificado
+1177,56939,2024-11-12,1,32.69,0,Produto com defeito
+1178,56965,2025-01-14,1,12.17,0,Produto com defeito
+1179,56977,2024-02-21,1,29.27,1,Validade/qualidade
+1180,57027,2025-06-09,1,19.05,0,Arrependimento
+1181,57039,2023-01-15,1,26.75,1,Produto diferente do esperado
+1182,57079,2023-09-09,1,51.64,1,Produto com defeito
+1183,57115,2023-01-19,1,209.04,0,Arrependimento
+1184,57155,2024-10-19,1,4.73,1,Erro na compra
+1185,57173,2023-03-31,1,4.33,0,Produto com defeito
+1186,57249,2023-05-22,1,236.59,1,Produto danificado
+1187,57343,2023-10-22,2,54.05,2,Produto danificado
+1188,57386,2025-03-01,1,679.76,0,Produto diferente do esperado
+1189,57477,2025-06-23,1,19.55,1,Produto danificado
+1190,57575,2025-04-08,1,3028.7,0,Erro na compra
+1191,57643,2024-09-30,1,493.78,1,Arrependimento
+1192,57734,2023-06-18,1,6.78,0,Produto com defeito
+1193,57744,2023-03-14,1,11.35,0,Erro na compra
+1194,57754,2023-03-20,1,555.88,0,Produto diferente do esperado
+1195,57768,2025-03-31,1,33.45,0,Erro na compra
+1196,57778,2025-02-20,1,1472.42,1,Erro na compra
+1197,57808,2025-09-02,1,26.97,0,Produto com defeito
+1198,57809,2025-02-04,1,15.36,0,Arrependimento
+1199,57848,2023-03-14,1,16.94,1,Validade/qualidade
+1200,57858,2023-06-06,1,25.4,0,Produto com defeito
+1201,57870,2023-08-09,1,7.88,1,Produto diferente do esperado
+1202,57986,2023-05-13,1,10.69,0,Produto com defeito
+1203,57990,2025-01-14,2,29.72,2,Erro na compra
+1204,58019,2023-06-04,2,14.08,2,Arrependimento
+1205,58031,2024-04-14,1,19.51,1,Produto danificado
+1206,58033,2024-09-14,1,9.07,0,Erro na compra
+1207,58047,2024-06-07,1,3.29,0,Produto com defeito
+1208,58325,2026-01-09,1,14.31,1,Produto diferente do esperado
+1209,58388,2025-07-11,3,43.44,0,Produto com defeito
+1210,58400,2024-01-12,1,5.16,0,Produto com defeito
+1211,58453,2025-08-27,1,324.81,0,Arrependimento
+1212,58472,2024-03-12,1,27.71,1,Arrependimento
+1213,58527,2025-01-05,1,71.53,0,Erro na compra
+1214,58534,2025-12-13,1,81.13,1,Produto com defeito
+1215,58575,2025-10-19,1,170.73,1,Produto com defeito
+1216,58637,2025-12-04,1,6.43,0,Erro na compra
+1217,58738,2023-12-12,1,2413.24,1,Validade/qualidade
+1218,58744,2025-11-13,2,22.73,1,Arrependimento
+1219,58766,2024-07-14,1,8.27,1,Erro na compra
+1220,58770,2023-02-03,1,9.36,0,Produto com defeito
+1221,58780,2024-06-10,1,10.32,1,Validade/qualidade
+1222,58789,2024-12-20,1,7.95,1,Produto diferente do esperado
+1223,58820,2023-08-18,2,420.25,1,Erro na compra
+1224,58844,2024-01-29,2,15.12,1,Produto danificado
+1225,58876,2025-08-19,1,462.69,0,Erro na compra
+1226,58892,2025-09-08,3,47.76,3,Validade/qualidade
+1227,59024,2024-07-16,1,35.81,0,Produto danificado
+1228,59025,2023-03-24,1,55.1,0,Produto diferente do esperado
+1229,59125,2024-11-19,1,29.72,1,Arrependimento
+1230,59144,2023-07-28,1,194.0,0,Produto com defeito
+1231,59155,2024-05-03,1,4.7,0,Erro na compra
+1232,59172,2023-09-12,1,3648.92,0,Arrependimento
+1233,59252,2025-12-24,2,15.4,0,Produto diferente do esperado
+1234,59281,2023-12-24,1,28.26,1,Erro na compra
+1235,59282,2025-08-14,1,94.32,1,Produto com defeito
+1236,59357,2024-06-01,1,4.71,0,Produto com defeito
+1237,59361,2024-09-22,1,1423.68,1,Produto diferente do esperado
+1238,59400,2024-05-06,1,27.89,0,Arrependimento
+1239,59472,2023-05-03,4,42.6,3,Produto diferente do esperado
+1240,59489,2023-06-10,1,3.53,1,Produto com defeito
+1241,59605,2025-12-12,1,242.66,0,Arrependimento
+1242,59620,2023-12-03,1,9.72,0,Produto diferente do esperado
+1243,59625,2025-07-28,3,576.5,1,Produto danificado
+1244,59646,2023-07-14,1,81.23,1,Produto com defeito
+1245,59647,2025-02-19,1,8.8,1,Erro na compra
+1246,59721,2024-12-23,1,13.19,0,Produto com defeito
+1247,59772,2025-06-14,1,17.37,0,Produto diferente do esperado
+1248,59802,2024-06-20,1,123.86,0,Produto com defeito
+1249,59806,2024-01-09,2,61.33,0,Validade/qualidade
+1250,59859,2024-04-21,1,1209.4,1,Produto com defeito
+1251,59876,2023-10-10,1,3.6,0,Produto diferente do esperado

@@ -1,0 +1,201 @@
+id_produto,nome_produto,categoria,subcategoria,marca,unidade_medida,preco_lista_atual
+1,Nescau - Achocolatado 370 g,Alimentos,Achocolatado,Nestlé,un,14.16
+2,Ninho - Leite em pó 380 g,Alimentos,Leite,Nestlé,un,21.21
+3,Maizena - Amido de milho 500 g,Alimentos,Amido,Maizena,un,5.95
+4,"KitKat - Chocolate 41,5 g",Alimentos,Chocolate,Nestlé,un,5.87
+5,Nutella - Creme de avelã 350 g,Alimentos,Creme,Ferrero,un,33.07
+6,Leite Moça - Leite condensado 395 g,Alimentos,Leite,Nestlé,un,7.94
+7,Toddy - Achocolatado 370 g,Alimentos,Achocolatado,PepsiCo,un,13.32
+8,Oreo - Biscoito 90 g,Alimentos,Biscoito,Mondelēz,un,4.45
+9,Trakinas - Biscoito recheado 126 g,Alimentos,Biscoito,Mondelēz,un,4.11
+10,Passatempo - Biscoito recheado 130 g,Alimentos,Biscoito,Nestlé,un,5.39
+11,Club Social - Biscoito 144 g,Alimentos,Biscoito,Mondelēz,un,9.67
+12,Piraquê - Biscoito água e sal 200 g,Alimentos,Biscoito,Piraquê,un,6.83
+13,Ades - Bebida de soja 1 L,Bebidas,Bebida,Ades,un,10.26
+14,Yoki - Farofa pronta 400 g,Alimentos,Farofa,Yoki,un,6.16
+15,Dona Benta - Farinha de trigo 1 kg,Alimentos,Farinha,Dona Benta,un,8.11
+16,Renata - Macarrão espaguete 500 g,Alimentos,Macarrão,Selmi,un,7.79
+17,Barilla - Macarrão penne 500 g,Alimentos,Macarrão,Barilla,un,8.7
+18,Quaker - Aveia em flocos 170 g,Alimentos,Aveia,PepsiCo,un,6.71
+19,Panco - Pão de forma 500 g,Alimentos,Pão,Panco,un,12.79
+20,Wickbold - Pão integral 500 g,Alimentos,Pão,Wickbold,un,10.49
+21,Hellmann's - Maionese 500 g,Alimentos,Maionese,Unilever,un,13.9
+22,Heinz - Ketchup 397 g,Alimentos,Ketchup,Kraft Heinz,un,17.82
+23,Kraft - Requeijão 200 g,Alimentos,Requeijão,Kraft,un,9.37
+24,Danone - Iogurte natural 170 g,Alimentos,Iogurte,Danone,un,3.39
+25,Activia - Iogurte 170 g,Alimentos,Iogurte,Danone,un,6.39
+26,Nestlé - Cereal matinal 300 g,Alimentos,Cereal,Nestlé,un,20.49
+27,Camil - Arroz tipo 1 5 kg,Alimentos,Arroz,Camil,un,29.21
+28,Tio João - Arroz tipo 1 5 kg,Alimentos,Arroz,Josapar,un,36.8
+29,União - Açúcar refinado 1 kg,Alimentos,Açúcar,Camil,un,4.77
+30,3 Corações - Café torrado 500 g,Alimentos,Café,3 Corações,un,16.67
+31,Pilão - Café torrado 500 g,Alimentos,Café,JDE,un,25.51
+32,Melitta - Café torrado 500 g,Alimentos,Café,Melitta,un,31.01
+33,Phebo - Bala sortida 500 g,Alimentos,Bala,Phebo,un,15.0
+34,Fini - Gomas 80 g,Alimentos,Gomas,Fini,un,9.42
+35,Bauducco - Panettone 400 g,Alimentos,Panettone,Bauducco,un,16.58
+36,Coca-Cola - Refrigerante 2 L,Bebidas,Refrigerante,Coca-Cola,un,12.57
+37,Coca-Cola Zero - Refrigerante 2 L,Bebidas,Refrigerante,Coca-Cola,un,11.9
+38,Fanta Laranja - Refrigerante 2 L,Bebidas,Refrigerante,Coca-Cola,un,8.7
+39,Sprite - Refrigerante 2 L,Bebidas,Refrigerante,Coca-Cola,un,6.72
+40,Pepsi - Refrigerante 2 L,Bebidas,Refrigerante,PepsiCo,un,9.16
+41,Guaraná Antarctica - Refrigerante 2 L,Bebidas,Refrigerante,Ambev,un,8.89
+42,"Schweppes - Tônica 1,5 L",Bebidas,Tônica,Coca-Cola,un,11.8
+43,Del Valle - Néctar 1 L,Bebidas,Néctar,Coca-Cola,un,7.0
+44,Dolly - Refrigerante 2 L,Bebidas,Refrigerante,Dolly,un,7.63
+45,"Água Crystal - Água mineral 1,5 L",Bebidas,Água,Coca-Cola,un,3.07
+46,"São Lourenço - Água mineral 1,5 L",Bebidas,Água,Minalba,un,6.14
+47,Red Bull - Energético 250 ml,Bebidas,Energético,Red Bull,un,8.35
+48,Monster - Energético 473 ml,Bebidas,Energético,Coca-Cola,un,10.43
+49,Gatorade - Bebida esportiva 500 ml,Bebidas,Bebida,PepsiCo,un,5.61
+50,Powerade - Bebida esportiva 500 ml,Bebidas,Bebida,Coca-Cola,un,7.4
+51,"Leão - Chá mate 1,5 L",Bebidas,Chá,Coca-Cola,un,9.2
+52,"Lipton - Chá gelado 1,5 L",Bebidas,Chá,PepsiCo,un,8.09
+53,Suco Natural One - Suco integral 1 L,Bebidas,Suco,Natural One,un,15.34
+54,Tampico - Bebida cítrica 2 L,Bebidas,Bebida,Tampico,un,9.64
+55,Maguary - Suco concentrado 500 ml,Bebidas,Suco,Maguary,un,4.54
+56,Cerveja Heineken - Cerveja long neck 330 ml,Bebidas,Cerveja,Heineken,un,5.55
+57,Cerveja Brahma - Cerveja lata 350 ml,Bebidas,Cerveja,Ambev,un,4.41
+58,Cerveja Skol - Cerveja lata 350 ml,Bebidas,Cerveja,Ambev,un,3.24
+59,Stella Artois - Cerveja long neck 330 ml,Bebidas,Cerveja,Ambev,un,6.24
+60,Água de Coco Obrigado - Água de coco 1 L,Bebidas,Água,Obrigado,un,13.44
+61,"OMO - Sabão em pó 1,6 kg",Limpeza doméstica,Sabão,Unilever,un,19.16
+62,"Brilhante - Sabão em pó 1,6 kg",Limpeza doméstica,Sabão,Unilever,un,24.92
+63,"Ariel - Sabão em pó 1,6 kg",Limpeza doméstica,Sabão,P&G,un,23.75
+64,Ypê - Detergente 500 ml,Limpeza doméstica,Detergente,Ypê,un,3.93
+65,Limpol - Detergente 500 ml,Limpeza doméstica,Detergente,Bombril,un,2.84
+66,Veja - Limpador multiuso 500 ml,Limpeza doméstica,Limpador,Reckitt,un,10.28
+67,Cif - Limpador cremoso 450 ml,Limpeza doméstica,Limpador,Unilever,un,11.62
+68,Bombril - Lã de aço 8 un.,Limpeza doméstica,Lã,Bombril,un,3.0
+69,Assolan - Lã de aço 8 un.,Limpeza doméstica,Lã,Assolan,un,3.58
+70,Pinho Sol - Desinfetante 1 L,Limpeza doméstica,Desinfetante,SC Johnson,un,11.02
+71,Lysoform - Desinfetante 1 L,Limpeza doméstica,Desinfetante,Reckitt,un,15.59
+72,Coala - Desinfetante 120 ml,Limpeza doméstica,Desinfetante,Coala,un,7.65
+73,Downy - Amaciante 1 L,Limpeza doméstica,Amaciante,P&G,un,18.02
+74,Comfort - Amaciante 1 L,Limpeza doméstica,Amaciante,Unilever,un,14.64
+75,Vanich - Tira-manchas 450 g,Limpeza doméstica,Tira-manchas,Reckitt,un,20.35
+76,Veja Gold - Limpador 500 ml,Limpeza doméstica,Limpador,Reckitt,un,9.81
+77,Mr. Músculo - Limpador 500 ml,Limpeza doméstica,Limpador,SC Johnson,un,13.6
+78,Sapólio Radium - Saponáceo 300 g,Limpeza doméstica,Saponáceo,Bombril,un,8.46
+79,Uau - Limpador perfumado 500 ml,Limpeza doméstica,Limpador,Ingleza,un,5.22
+80,Ingleza - Cera líquida 750 ml,Limpeza doméstica,Cera,Ingleza,un,14.73
+81,Scotch-Brite - Esponja multiuso 3 un.,Limpeza doméstica,Esponja,3M,un,7.04
+82,Flash Limp - Pano multiuso 5 un.,Limpeza doméstica,Pano,Flash Limp,un,9.7
+83,Kärcher - Detergente concentrado 1 L,Limpeza doméstica,Detergente,Kärcher,un,29.15
+84,Sanol - Desinfetante 2 L,Limpeza doméstica,Desinfetante,Sanol,un,12.48
+85,Minuano - Detergente 500 ml,Limpeza doméstica,Detergente,Flora,un,3.92
+86,Dove - Sabonete 90 g,Higiene pessoal,Sabonete,Unilever,un,4.16
+87,Rexona - Desodorante aerosol 150 ml,Higiene pessoal,Desodorante,Unilever,un,16.43
+88,Colgate - Creme dental 90 g,Higiene pessoal,Creme,Colgate-Palmolive,un,4.51
+89,Oral-B - Escova dental média,Higiene pessoal,Escova,P&G,un,13.56
+90,Nivea - Creme hidratante 200 ml,Higiene pessoal,Creme,Beiersdorf,un,31.13
+91,Neutrogena - Hidratante facial 50 g,Higiene pessoal,Hidratante,Kenvue,un,57.23
+92,Johnson's - Shampoo infantil 200 ml,Cuidados com cabelos,Shampoo,Kenvue,un,15.23
+93,Granado - Sabonete glicerina 90 g,Higiene pessoal,Sabonete,Granado,un,6.98
+94,Protex - Sabonete antibacteriano 85 g,Higiene pessoal,Sabonete,Colgate-Palmolive,un,3.58
+95,Palmolive - Sabonete 150 g,Higiene pessoal,Sabonete,Colgate-Palmolive,un,4.34
+96,Gillette - Aparelho de barbear,Higiene pessoal,Aparelho,P&G,un,14.63
+97,Always - Absorvente pacote,Higiene pessoal,Absorvente,P&G,un,10.56
+98,Intimus - Absorvente pacote,Higiene pessoal,Absorvente,Kimberly-Clark,un,8.26
+99,Carefree - Protetor diário,Higiene pessoal,Protetor,Johnson & Johnson,un,10.9
+100,Pantene - Condicionador 175 ml,Cuidados com cabelos,Condicionador,P&G,un,17.41
+101,Listerine - Enxaguante bucal 500 ml,Higiene pessoal,Enxaguante,Kenvue,un,22.0
+102,Carméd - Protetor labial,Higiene pessoal,Protetor,Carmed,un,20.51
+103,Bepantol - Derma creme 20 g,Higiene pessoal,Derma,Bayer,un,36.37
+104,Needs - Algodão 50 g,Higiene pessoal,Algodão,RD Saúde,un,8.31
+105,Cremer - Hastes flexíveis 75 un.,Higiene pessoal,Hastes,Cremer,un,6.06
+106,Pampers - Fralda pacote pequeno,Higiene pessoal,Fralda,P&G,un,29.3
+107,Huggies - Fralda pacote pequeno,Higiene pessoal,Fralda,Kimberly-Clark,un,32.94
+108,Tena - Absorvente geriátrico,Higiene pessoal,Absorvente,Essity,un,32.28
+109,Baruel - Talco infantil 100 g,Higiene pessoal,Talco,Baruel,un,14.41
+110,Olla - Preservativos pacote,Higiene pessoal,Preservativos,Reckitt,un,13.17
+111,Pantene - Shampoo 400 ml,Cuidados com cabelos,Shampoo,P&G,un,21.04
+112,Elseve - Shampoo 400 ml,Cuidados com cabelos,Shampoo,L'Oréal,un,30.32
+113,Seda - Shampoo 325 ml,Cuidados com cabelos,Shampoo,Unilever,un,13.55
+114,Salon Line - Creme para pentear 300 ml,Cuidados com cabelos,Creme,Salon Line,un,20.47
+115,Lola Cosmetics - Máscara capilar 450 g,Cuidados com cabelos,Máscara,Lola,un,47.25
+116,Dove - Shampoo 400 ml,Cuidados com cabelos,Shampoo,Unilever,un,19.3
+117,Head & Shoulders - Shampoo 400 ml,Cuidados com cabelos,Shampoo,P&G,un,36.06
+118,TRESemmé - Condicionador 400 ml,Cuidados com cabelos,Condicionador,Unilever,un,27.71
+119,Skala - Creme de tratamento 1 kg,Cuidados com cabelos,Creme,Skala,un,15.11
+120,Novex - Creme de tratamento 1 kg,Cuidados com cabelos,Creme,Embelleze,un,19.34
+121,Wella - Coloração permanente,Cuidados com cabelos,Coloração,Wella,un,35.81
+122,Koleston - Coloração permanente,Cuidados com cabelos,Coloração,Wella,un,21.62
+123,Garnier Fructis - Shampoo 400 ml,Cuidados com cabelos,Shampoo,L'Oréal,un,19.79
+124,Bio Extratus - Máscara capilar 250 g,Cuidados com cabelos,Máscara,Bio Extratus,un,28.4
+125,Elseve - Óleo extraordinário 100 ml,Cuidados com cabelos,Óleo,L'Oréal,un,44.29
+126,Taiff - Escova secadora,Cuidados com cabelos,Escova,Taiff,un,214.71
+127,Philco - Secador de cabelo 1800 W,Cuidados com cabelos,Secador,Philco,un,222.48
+128,Gama Italy - Prancha alisadora,Cuidados com cabelos,Prancha,GA.MA,un,178.93
+129,Salon Line - Gelatina capilar 550 g,Cuidados com cabelos,Gelatina,Salon Line,un,21.78
+130,L'Oréal Professionnel - Máscara capilar 250 g,Cuidados com cabelos,Máscara,L'Oréal,un,110.6
+131,Samsung Galaxy A15 - Smartphone 128 GB,Eletrônicos,Smartphone,Samsung,un,850.45
+132,Samsung Galaxy A25 - Smartphone 256 GB,Eletrônicos,Smartphone,Samsung,un,1414.04
+133,Samsung Galaxy S24 - Smartphone 256 GB,Eletrônicos,Smartphone,Samsung,un,4641.15
+134,Motorola Moto G54 - Smartphone 256 GB,Eletrônicos,Smartphone,Motorola,un,1296.29
+135,Motorola Moto G84 - Smartphone 256 GB,Eletrônicos,Smartphone,Motorola,un,1456.45
+136,Xiaomi Redmi Note 13 - Smartphone 256 GB,Eletrônicos,Smartphone,Xiaomi,un,1058.12
+137,Apple iPhone 13 - Smartphone 128 GB,Eletrônicos,Smartphone,Apple,un,3104.58
+138,JBL Go 3 - Caixa de som portátil,Eletrônicos,Caixa,JBL,un,223.33
+139,JBL Flip 6 - Caixa de som portátil,Eletrônicos,Caixa,JBL,un,865.52
+140,Logitech M170 - Mouse sem fio,Eletrônicos,Mouse,Logitech,un,82.95
+141,Logitech K120 - Teclado USB,Eletrônicos,Teclado,Logitech,un,84.12
+142,Logitech C270 - Webcam HD,Eletrônicos,Webcam,Logitech,un,165.76
+143,Kingston DataTraveler - Pen drive 64 GB,Eletrônicos,Pen,Kingston,un,40.98
+144,SanDisk Ultra - Cartão microSD 128 GB,Eletrônicos,Cartão,SanDisk,un,76.51
+145,Samsung T7 - SSD externo 1 TB,Eletrônicos,SSD,Samsung,un,488.28
+146,WD Elements - HD externo 2 TB,Eletrônicos,HD,Western Digital,un,662.85
+147,TP-Link Archer C6 - Roteador Wi-Fi,Eletrônicos,Roteador,TP-Link,un,274.89
+148,Intelbras Izy - Câmera inteligente,Eletrônicos,Câmera,Intelbras,un,347.7
+149,Philips Hue - Lâmpada inteligente,Eletrônicos,Lâmpada,Philips,un,203.46
+150,Amazon Echo Dot - Smart speaker,Eletrônicos,Smart,Amazon,un,318.96
+151,Fire TV Stick - Dispositivo streaming,Eletrônicos,Dispositivo,Amazon,un,310.44
+152,"Positivo Vision - Notebook 15,6 pol.",Eletrônicos,Notebook,Positivo,un,2332.13
+153,"Acer Aspire 5 - Notebook 15,6 pol.",Eletrônicos,Notebook,Acer,un,4011.71
+154,"Lenovo IdeaPad 3 - Notebook 15,6 pol.",Eletrônicos,Notebook,Lenovo,un,3852.18
+155,Canon Pixma - Impressora multifuncional,Eletrônicos,Impressora,Canon,un,385.01
+156,Tramontina - Jogo de panelas 5 peças,Casa e cozinha,Jogo,Tramontina,un,226.29
+157,Arno - Liquidificador 550 W,Casa e cozinha,Liquidificador,Arno,un,148.24
+158,Mondial - Air fryer 4 L,Casa e cozinha,Air,Mondial,un,334.36
+159,Philips Walita - Mixer 3 em 1,Casa e cozinha,Mixer,Philips,un,301.27
+160,Britânia - Ventilador 40 cm,Casa e cozinha,Ventilador,Britânia,un,261.86
+161,Electrolux - Aspirador de pó,Casa e cozinha,Aspirador,Electrolux,un,294.66
+162,Consul - Micro-ondas 20 L,Casa e cozinha,Micro-ondas,Consul,un,556.02
+163,Brastemp - Liquidificador 1200 W,Casa e cozinha,Liquidificador,Brastemp,un,296.92
+164,Oster - Cafeteira elétrica,Casa e cozinha,Cafeteira,Oster,un,206.02
+165,Black+Decker - Ferro a vapor,Casa e cozinha,Ferro,Black+Decker,un,127.5
+166,Stanley - Garrafa térmica 1 L,Casa e cozinha,Garrafa,Stanley,un,403.87
+167,Invicta - Garrafa térmica 1 L,Casa e cozinha,Garrafa,Invicta,un,77.55
+168,Tupperware - Pote hermético,Casa e cozinha,Pote,Tupperware,un,59.58
+169,Plasútil - Organizador plástico,Casa e cozinha,Organizador,Plasútil,un,30.49
+170,Ou - Lixeira 12 L,Casa e cozinha,Lixeira,Ou,un,46.47
+171,Sanremo - Bacia plástica 10 L,Casa e cozinha,Bacia,Sanremo,un,24.5
+172,Brinox - Frigideira antiaderente,Casa e cozinha,Frigideira,Brinox,un,100.84
+173,"Rochedo - Panela de pressão 4,5 L",Casa e cozinha,Panela,Groupe SEB,un,180.21
+174,Nadir - Jogo de copos 6 un.,Casa e cozinha,Jogo,Nadir,un,45.4
+175,Oxford - Jogo de pratos 6 peças,Casa e cozinha,Jogo,Oxford,un,153.44
+176,Cisne - Varal de chão,Casa e cozinha,Varal,Secalux,un,142.44
+177,MOR - Cadeira dobrável,Casa e cozinha,Cadeira,MOR,un,132.96
+178,Ventisol - Ventilador de mesa,Casa e cozinha,Ventilador,Ventisol,un,109.61
+179,Atlas - Fogão 4 bocas,Casa e cozinha,Fogão,Atlas,un,1082.22
+180,Suggar - Depurador de ar,Casa e cozinha,Depurador,Suggar,un,490.67
+181,LEGO City - Kit de construção,Brinquedos e papelaria,Kit,LEGO,un,107.02
+182,Play-Doh - Massinha 4 potes,Brinquedos e papelaria,Massinha,Hasbro,un,32.24
+183,Faber-Castell - Lápis de cor 24 cores,Brinquedos e papelaria,Lápis,Faber-Castell,un,34.26
+184,Bic - Caneta esferográfica 4 un.,Brinquedos e papelaria,Caneta,BIC,un,9.83
+185,Pilot - Caneta marcador,Brinquedos e papelaria,Caneta,Pilot,un,10.39
+186,Tilibra - Caderno universitário 10 matérias,Brinquedos e papelaria,Caderno,Tilibra,un,22.75
+187,Jandaia - Caderno 96 folhas,Brinquedos e papelaria,Caderno,Jandaia,un,16.97
+188,CIS - Estojo escolar,Brinquedos e papelaria,Estojo,CIS,un,26.94
+189,Compactor - Caneta hidrográfica 12 cores,Brinquedos e papelaria,Caneta,Compactor,un,22.08
+190,Maped - Tesoura escolar,Brinquedos e papelaria,Tesoura,Maped,un,11.81
+191,Stabilo - Marca-texto 4 cores,Brinquedos e papelaria,Marca-texto,Stabilo,un,25.07
+192,Pritt - Cola bastão 20 g,Brinquedos e papelaria,Cola,Pritt,un,10.74
+193,Acrilex - Tinta guache 6 cores,Brinquedos e papelaria,Tinta,Acrilex,un,20.68
+194,Hot Wheels - Carrinho unidade,Brinquedos e papelaria,Carrinho,Mattel,un,10.08
+195,Barbie - Boneca fashion,Brinquedos e papelaria,Boneca,Mattel,un,99.75
+196,Playmobil - Kit figuras,Brinquedos e papelaria,Kit,Playmobil,un,146.31
+197,Grow - Jogo de tabuleiro,Brinquedos e papelaria,Jogo,Grow,un,90.63
+198,Estrela - Jogo de tabuleiro,Brinquedos e papelaria,Jogo,Estrela,un,92.9
+199,Candide - Brinquedo educativo,Brinquedos e papelaria,Brinquedo,Candide,un,50.78
+200,Sunny - Boneco articulado,Brinquedos e papelaria,Boneco,Sunny,un,68.78

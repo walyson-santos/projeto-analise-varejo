@@ -1,0 +1,13 @@
+﻿id_loja,nome_loja,cidade,estado,regiao,data_abertura,tipo_loja
+1,Varejo Horizonte - JP Centro,João Pessoa,PB,Nordeste,2022-03-12,Rua
+2,Varejo Horizonte - JP Bancários,João Pessoa,PB,Nordeste,2023-09-04,Rua
+3,Varejo Horizonte - Campina Centro,Campina Grande,PB,Nordeste,2019-04-03,Rua
+4,Varejo Horizonte - Recife Boa Viagem,Recife,PE,Nordeste,2023-07-14,Rua
+5,Varejo Horizonte - Recife Centro,Recife,PE,Nordeste,2021-06-18,Bairro
+6,Varejo Horizonte - São Paulo Paulista,São Paulo,SP,Sudeste,2018-03-13,Rua
+7,Varejo Horizonte - São Paulo Tatuapé,São Paulo,SP,Sudeste,2018-01-19,Shopping
+8,Varejo Horizonte - São Paulo Pinheiros,São Paulo,SP,Sudeste,2020-07-19,Rua
+9,Varejo Horizonte - BH Savassi,Belo Horizonte,MG,Sudeste,2023-04-25,Rua
+10,Varejo Horizonte - BH Centro,Belo Horizonte,MG,Sudeste,2020-03-15,Rua
+11,Varejo Horizonte - Curitiba Centro,Curitiba,PR,Sul,2020-05-30,Rua
+12,Varejo Horizonte - Curitiba Batel,Curitiba,PR,Sul,2018-10-25,Shopping

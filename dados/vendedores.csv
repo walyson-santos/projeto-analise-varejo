@@ -1,0 +1,49 @@
+﻿id_vendedor,id_loja,nome_vendedor,equipe,data_admissao
+1,1,Larissa Costa,Vendas A,2021-03-27
+2,1,Tiago Nunes,Vendas A,2023-01-01
+3,1,Tiago Oliveira,Vendas B,2023-01-02
+4,1,Ana Almeida,Atendimento,2022-10-16
+5,2,Paula Oliveira,Vendas B,2023-01-03
+6,2,Paula Ferreira,Atendimento,2022-04-24
+7,2,Sofia Santos,Especialistas,2023-01-01
+8,2,Larissa Pereira,Especialistas,2023-01-01
+9,3,Natália Santos,Especialistas,2023-01-02
+10,3,Larissa Lima,Atendimento,2022-02-19
+11,3,Ana Mendes,Vendas A,2021-07-18
+12,3,Elisa Lima,Especialistas,2022-04-17
+13,4,Heitor Lima,Vendas A,2022-04-30
+14,4,João Ferreira,Vendas A,2022-09-10
+15,4,Sofia Souza,Vendas A,2023-01-01
+16,4,Elisa Oliveira,Vendas B,2023-01-01
+17,5,Felipe Oliveira,Vendas A,2021-06-20
+18,5,Rafael Nunes,Vendas A,2023-01-04
+19,5,Heitor Lima,Atendimento,2022-02-02
+20,5,Tiago Lima,Vendas A,2022-09-15
+21,6,Paula Dias,Vendas B,2023-01-01
+22,6,João Oliveira,Especialistas,2021-01-09
+23,6,Giovana Oliveira,Especialistas,2023-01-02
+24,6,Isabela Lima,Vendas B,2022-05-07
+25,7,Otávio Oliveira,Vendas B,2021-08-19
+26,7,Heitor Pereira,Vendas A,2023-01-01
+27,7,Elisa Santos,Vendas B,2023-01-01
+28,7,Bruno Souza,Vendas A,2023-01-01
+29,8,Rafael Oliveira,Vendas A,2023-01-01
+30,8,Rafael Santos,Vendas B,2023-01-03
+31,8,Ana Oliveira,Atendimento,2021-07-13
+32,8,Bruno Pereira,Atendimento,2023-01-01
+33,9,Giovana Ferreira,Atendimento,2023-01-01
+34,9,Isabela Pereira,Especialistas,2022-10-19
+35,9,Bruno Oliveira,Especialistas,2023-01-01
+36,9,Sofia Barros,Vendas A,2022-07-28
+37,10,Larissa Santos,Vendas A,2023-01-01
+38,10,Giovana Nunes,Atendimento,2023-01-01
+39,10,Otávio Ribeiro,Atendimento,2021-10-12
+40,10,Ana Barros,Vendas A,2021-11-20
+41,11,Rafael Dias,Vendas A,2023-01-01
+42,11,Sofia Barros,Atendimento,2021-03-23
+43,11,Larissa Ribeiro,Atendimento,2021-01-29
+44,11,Tiago Oliveira,Atendimento,2021-12-25
+45,12,Isabela Mendes,Especialistas,2023-01-01
+46,12,Ana Souza,Atendimento,2023-01-01
+47,12,Heitor Gomes,Especialistas,2023-01-02
+48,12,Camila Barros,Especialistas,2023-01-01
