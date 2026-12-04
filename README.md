@@ -17,6 +17,7 @@ O projeto contempla desde a exploração e preparação dos dados até a modelag
 - Analisar lojas e estados com desempenho abaixo do esperado.
 - Avaliar lucro bruto e margem bruta.
 - Comparar o desempenho mensal com o mês anterior.
+- Identificar padrões de devoluções e seus impactos financeiros.
 - Transformar os resultados em recomendações de negócio.
 
 ## 3. Tecnologias utilizadas
@@ -74,6 +75,8 @@ Os resultados consolidados do período de janeiro de 2023 a dezembro de 2025 for
 | Lucro bruto | R$ 2.790.396,56 |
 | Margem bruta | 29,32% |
 
+Os resultados demonstram que a operação apresentou faturamento líquido superior a R$ 9,5 milhões no período, com lucro bruto de aproximadamente R$ 2,79 milhões.
+
 ## 6. Regras de negócio
 
 Para garantir consistência nos indicadores, foram definidas as seguintes regras:
@@ -103,16 +106,108 @@ O projeto utiliza os seguintes relacionamentos:
 
 Os relacionamentos foram estruturados considerando as chaves primárias e estrangeiras de cada tabela.
 
-## 8. Recomendações de negócio
+## 8. Análises e recomendações de negócio
 
-A análise permite estruturar algumas frentes de investigação e acompanhamento:
+As análises realizadas no dashboard permitiram identificar padrões de comportamento, concentrações de faturamento e unidades que merecem acompanhamento gerencial.
 
-- **Produtos:** acompanhar os produtos com maiores quedas de faturamento e investigar possíveis fatores como disponibilidade, preço e comportamento da demanda.
-- **Lojas:** investigar unidades com retração de faturamento e comparar seus resultados com outras lojas.
-- **Categorias:** acompanhar a participação de cada categoria para identificar oportunidades de crescimento e possíveis concentrações de receita.
-- **Rentabilidade:** avaliar o impacto de descontos e devoluções sobre o lucro e a margem bruta.
+### 8.1. Comportamento sazonal do faturamento
 
-Essas recomendações representam pontos de investigação e ação. Os dados de faturamento, isoladamente, não permitem determinar as causas de uma queda.
+Foi identificado um padrão recorrente de crescimento do faturamento entre novembro e dezembro, seguido por uma redução entre dezembro e fevereiro. A recuperação começa a partir de março.
+
+Fevereiro apresenta os menores volumes de vendas no comportamento observado.
+
+**Recomendação:** considerar esse padrão no planejamento comercial, ajustando metas, campanhas e estoques para os períodos de menor faturamento. A sazonalidade deve ser acompanhada nos próximos períodos para verificar se o comportamento se mantém.
+
+### 8.2. Concentração do faturamento em São Paulo
+
+As três lojas localizadas em São Paulo concentram aproximadamente 35,1% do faturamento líquido da rede.
+
+A unidade São Paulo Paulista apresenta o maior faturamento acumulado, com aproximadamente R$ 1,41 milhão.
+
+**Recomendação:** acompanhar a dependência de faturamento do estado, avaliar oportunidades de crescimento nas demais regiões e identificar práticas comerciais que possam ser replicadas em outras unidades.
+
+### 8.3. Desempenho de produtos e categorias
+
+A categoria Eletrônicos apresenta o maior faturamento entre as categorias analisadas.
+
+O Apple iPhone 13 aparece como líder mensal de faturamento em 31 dos 36 meses analisados, indicando forte participação recorrente no resultado.
+
+Outro ponto de atenção é o WD Elements - HD externo 2 TB, que, apesar de ocupar a segunda posição em faturamento acumulado, apareceu entre os produtos com maiores quedas mensais de faturamento em 17 ocasiões.
+
+**Recomendação:**
+- Monitorar a participação da categoria Eletrônicos no faturamento total.
+- Acompanhar a dependência de produtos líderes.
+- Investigar as quedas recorrentes do WD Elements - HD externo 2 TB.
+- Avaliar disponibilidade, preços, descontos e comportamento da demanda antes de definir ações comerciais.
+
+### 8.4. Lojas com retração de faturamento
+
+A rede apresentou crescimento de 15,2% em 2024 e 7,3% em 2025. Apesar do crescimento geral, nem todas as unidades acompanharam essa evolução: 10 das 12 lojas cresceram em 2025.
+
+As principais retrações identificadas foram:
+
+| Loja | Variação em 2025 |
+|---|---:|
+| São Paulo Tatuapé | -13,4% |
+| Curitiba Batel | -12,5% |
+
+São Paulo Tatuapé apresentou redução aproximada de R$ 45 mil, enquanto Curitiba Batel registrou queda de aproximadamente R$ 35,2 mil.
+
+Também foram identificadas quedas recorrentes em Campina Centro e São Paulo Tatuapé, que apresentaram retrações em 19 dos 35 meses comparáveis.
+
+**Recomendação:**
+- Investigar as categorias e os produtos que mais contribuíram para as retrações.
+- Acompanhar a evolução do ticket médio e das devoluções.
+- Comparar o desempenho das unidades com lojas de características semelhantes.
+- Monitorar mensalmente as unidades que apresentam quedas recorrentes.
+
+### 8.5. Rentabilidade e devoluções
+
+A análise de rentabilidade identificou diferenças relevantes entre as unidades.
+
+| Loja | Indicador de destaque | Resultado |
+|---|---|---:|
+| BH Centro | Maior margem bruta | 30,80% |
+| Campina Centro | Menor margem bruta | 26,44% |
+| Campina Centro | Maior taxa de reembolso | 7,42% |
+| BH Centro | Taxa de reembolso | 2,25% |
+| Curitiba Batel | Menor taxa de reembolso | 1,76% |
+| Curitiba Centro | Margem bruta | 29,86% |
+| Recife Boa Viagem | Margem bruta | 29,82% |
+
+Campina Centro concentra indicadores que merecem atenção: menor faturamento acumulado, menor média mensal, menor margem bruta e maior taxa de reembolso.
+
+**Recomendação:**
+- Investigar os motivos das devoluções em Campina Centro.
+- Avaliar os impactos de descontos e reembolsos sobre a rentabilidade.
+- Comparar as práticas de unidades com melhores indicadores.
+- Acompanhar a reintegração de produtos devolvidos ao estoque.
+
+### 8.6. Identificação de referências positivas
+
+Algumas unidades apresentam indicadores que podem servir como referência para comparações internas.
+
+- **BH Centro:** maior margem bruta da rede, de 30,80%.
+- **Curitiba Centro:** crescimento de 22,7% em 2025, margem bruta de 29,86% e taxa de reintegração de itens devolvidos ao estoque de 55,8%.
+- **Recife Boa Viagem:** margem bruta de 29,82%.
+- **Curitiba Batel:** menor taxa de reembolso, de 1,76%.
+
+**Recomendação:** investigar quais práticas operacionais e comerciais podem explicar os bons resultados dessas unidades e avaliar a possibilidade de replicá-las em outras lojas.
+
+### 8.7. Priorização das ações gerenciais
+
+Com base nos indicadores identificados, as oportunidades de investigação podem ser organizadas da seguinte forma:
+
+| Prioridade | Unidade ou área | Ação recomendada |
+|---|---|---|
+| Alta | Campina Centro | Investigar faturamento, margem e devoluções |
+| Alta | São Paulo Tatuapé | Investigar retração de faturamento e redução do ticket médio |
+| Alta | Curitiba Batel | Investigar retração, principalmente em Eletrônicos e Casa e Cozinha |
+| Média | WD Elements - HD externo 2 TB | Investigar quedas recorrentes de faturamento |
+| Média | Categoria Eletrônicos | Monitorar concentração de faturamento |
+| Média | Planejamento comercial | Considerar o padrão sazonal observado |
+
+As recomendações representam oportunidades de investigação e ação. Os dados disponíveis permitem identificar onde estão as quedas e quais indicadores merecem atenção, mas não determinam isoladamente suas causas.
 
 ## 9. Estrutura do projeto
 
@@ -178,16 +273,19 @@ O dashboard foi desenvolvido no Power BI e está dividido em três páginas:
 ### Página 1 — Visão Geral Executiva
 
 Apresenta os principais indicadores financeiros do varejo, a evolução do faturamento e o desempenho geral da operação.
+
 ![Página 1 - Visão Geral Executiva](<power bi/Página 1 - Visão Geral Executiva.png>)
 
 ### Página 2 — Produtos e Categorias
 
 Permite analisar o faturamento, a rentabilidade e as variações de desempenho dos produtos e categorias.
-![Página 2 - Produtos e Categorias](<power bi/Página 2 -  Produtos e Categorias.png>)
+
+![Página 2 - Produtos e Categorias](<power bi/Página 2 - Produtos e Categorias.png>)
 
 ### Página 3 — Desempenho das Lojas
 
 Apresenta uma comparação entre as lojas, destacando o faturamento e as unidades com maiores quedas.
+
 ![Página 3 - Desempenho das Lojas](<power bi/Página 3 - Desempenho das Lojas.png>)
 
 O arquivo `.pbix` e as imagens das três páginas estão disponíveis na pasta `power bi`.
@@ -197,5 +295,7 @@ O arquivo `.pbix` e as imagens das três páginas estão disponíveis na pasta `
 Este projeto permitiu aplicar conceitos de análise de dados em um cenário de negócio, integrando exploração, tratamento, modelagem relacional, consultas SQL e visualização de indicadores.
 
 Além da construção do dashboard, o trabalho envolveu a definição de regras financeiras, validação da consistência dos dados e interpretação dos resultados para apoiar possíveis decisões gerenciais.
+
+A análise demonstrou que a construção de indicadores não deve ser o objetivo final de um projeto de Business Intelligence. É necessário interpretar os resultados, identificar pontos de atenção e transformar os achados em oportunidades de investigação e recomendações para o negócio.
 
 **Projeto desenvolvido para fins de estudo e composição de portfólio na área de Análise de Dados e Business Intelligence.**
