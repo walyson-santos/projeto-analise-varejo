@@ -232,10 +232,16 @@ projeto1_varejo_dados/
 │   └── 01_validacao.sql
 │
 ├── power bi/
-│   ├── arquivo_dashboard.pbix
-│   └── imagens/
+│   ├── Dashboard projeto1 varejo.pbix
+│   ├── Fundo 1.png
+│   ├── Fundo 2.png
+│   ├── Fundo 3.png
+│   ├── Página 1 - Visão Geral Executiva.png
+│   ├── Página 2 - Produtos e Categorias.png
+│   └── Página 3 - Desempenho das Lojas.png
 │
 ├── README.md
+├── requirements.txt
 └── .gitignore
 ```
 
