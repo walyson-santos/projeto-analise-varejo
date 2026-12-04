@@ -1,9 +1,13 @@
 import pandas as pd
-import os 
+import os
+from pathlib import Path 
 
-# print(os.listdir("C:/Users/walys/Downloads/Projetos Pessoais/projeto1_varejo_dados/dados/"))
 # Caminho ate o arquivo de vendas
-caminho_vendas = "C:/Users/walys/Downloads/Projetos Pessoais/projeto1_varejo_dados/dados/vendas.csv"
+
+pasta_projeto = Path(__file__).resolve().parent.parent
+pasta_dados = pasta_projeto / "dados"
+
+caminho_vendas = pasta_dados / "vendas.csv"
 
 # Leitura do arquivo CSV
 vendas = pd.read_csv(caminho_vendas)
@@ -84,11 +88,11 @@ vendas = pd.read_csv(caminho_vendas)
 ##################### PRIMEIROS TRATAMENTOS NA TABELA DE PRODUTOS  ###############################
 
 
-caminho_produtos = "C:/Users/walys/Downloads/Projetos Pessoais/projeto1_varejo_dados/dados/produtos.csv"
+caminho_produtos = pasta_dados / "produtos.csv"
 produtos = pd.read_csv(caminho_produtos)
 
 
-caminho_produtos_tratados = "C:/Users/walys/Downloads/Projetos Pessoais/projeto1_varejo_dados/dados/produtos_tratados.csv"
+caminho_produtos_tratados = pasta_dados / "produtos_tratados.csv"
 produtos_tratados = pd.read_csv(caminho_produtos_tratados)
 
 # print(produtos.shape)
@@ -154,14 +158,13 @@ produtos_tratados = pd.read_csv(caminho_produtos_tratados)
 # )
 
 # SALVANDO ESSAS ALTERAÇÕES NO CSV ORIGINAL
-#produtos.to_csv('C:/Users/walys/Downloads/Projetos Pessoais/projeto1_varejo_dados/dados/produtos_tratados.csv', index=False)
 
 
 ##################### PRIMEIROS TRATAMENTOS NA TABELA DE LOJAS  ###############################
 
 
 lojas = pd.read_csv(
-    "C:/Users/walys/Downloads/Projetos Pessoais/projeto1_varejo_dados/dados/lojas.csv",
+    pasta_dados / "lojas.csv",
     parse_dates=['data_abertura']
 )
 # print(lojas.shape)
@@ -176,28 +179,10 @@ lojas = pd.read_csv(
 # print(lojas['data_abertura'].max())
 
 
-##################### PRIMEIROS TRATAMENTOS NA TABELA DE CLIENTES ###############################
-
-# caminho = 'C:/Users/walys/Downloads/Projetos Pessoais/projeto1_varejo_dados/dados/clientes.csv'
-# clientes = pd.read_csv(caminho)
-# print(clientes.shape)
-# print(clientes.columns)
-# print(clientes.info())
-# print(clientes.isnull().sum())
-# print(clientes.duplicated().sum())
-# print(clientes['id_cliente'].duplicated().sum())
-# print(clientes['data_cadastro'].min())
-# print(clientes['data_cadastro'].max())
-# print(clientes['segmento_cliente'].value_counts())
-# print(clientes['tipo_cliente'].value_counts())
-# clientes['data_cadastro'] = pd.to_datetime(clientes['data_cadastro'])
-# clientes.info()
-
-
 
 ##################### PRIMEIROS TRATAMENTOS NA TABELA DE VENDEDORES ###############################
 
-caminho_vendedores = 'C:/Users/walys/Downloads/Projetos Pessoais/projeto1_varejo_dados/dados/vendedores.csv'
+caminho_vendedores = pasta_dados / "vendedores.csv"
 vendedores = pd.read_csv(caminho_vendedores)
 
 # print(vendedores.shape)
@@ -218,7 +203,7 @@ vendedores = pd.read_csv(caminho_vendedores)
 
 ##################### PRIMEIROS TRATAMENTOS NA TABELA DE DEVOLUCOES ###############################
 
-caminho_devolucoes = 'C:/Users/walys/Downloads/Projetos Pessoais/projeto1_varejo_dados/dados/devolucoes.csv'
+caminho_devolucoes = pasta_dados / 'devolucoes.csv'
 devolucoes = pd.read_csv(caminho_devolucoes)
 
 # print(devolucoes.shape)
@@ -306,20 +291,15 @@ devolucoes = pd.read_csv(caminho_devolucoes)
 # print(devolucoes_tratadas.shape)
 
 
-# devolucoes_tratadas.to_csv("C:/Users/walys/Downloads/Projetos Pessoais/projeto1_varejo_dados/dados/devolucoes_tratadas.csv", index=False)
-
-# print(pd.read_csv("C:/Users/walys/Downloads/Projetos Pessoais/projeto1_varejo_dados/dados/vendas_tratadas.csv").shape)
-# print(pd.read_csv("C:/Users/walys/Downloads/Projetos Pessoais/projeto1_varejo_dados/dados/devolucoes_tratadas.csv").shape)
-
 
 ##################### PRIMEIROS TRATAMENTOS NA TABELA DE VENDAS TRATADAS ###############################
-caminho_clientes = "C:/Users/walys/Downloads/Projetos Pessoais/projeto1_varejo_dados/dados/clientes.csv"
+caminho_clientes = pasta_dados / "clientes.csv"
 clientes = pd.read_csv(caminho_clientes)
 
-caminha_vendas_tratadas = "C:/Users/walys/Downloads/Projetos Pessoais/projeto1_varejo_dados/dados/vendas_tratadas.csv"
+caminha_vendas_tratadas = pasta_dados / "vendas_tratadas.csv"
 vendas_tratadas = pd.read_csv(caminha_vendas_tratadas)
 
-caminha_devolucoes_tratadas = "C:/Users/walys/Downloads/Projetos Pessoais/projeto1_varejo_dados/dados/devolucoes_tratadas.csv"
+caminha_devolucoes_tratadas = pasta_dados / "devolucoes_tratadas.csv"
 devolucoes_tratadas = pd.read_csv(caminha_devolucoes_tratadas)
 
 # condicao = ~devolucoes_tratadas['id_item_venda'].isin(vendas_tratadas['id_item_venda'])
