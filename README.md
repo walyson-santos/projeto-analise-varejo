@@ -280,7 +280,7 @@ Apresenta os principais indicadores financeiros do varejo, a evolução do fatur
 
 Permite analisar o faturamento, a rentabilidade e as variações de desempenho dos produtos e categorias.
 
-![Página 2 - Produtos e Categorias](<power bi/Página 2 - Produtos e Categorias.png>)
+![Página 2 - Produtos e Categorias](<power bi/Página 2 -  Produtos e Categorias.png>)
 
 ### Página 3 — Desempenho das Lojas
 
